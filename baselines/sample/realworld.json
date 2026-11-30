@@ -2,14 +2,14 @@
 	"suite": "realworld",
 	"lane": "sample",
 	"markless": {
-		"sha": "244dc43385fdb388abf5e8bb4df44acfb2a72c96",
+		"sha": "5a115b0d51beec1a36b4a9e6ae33698fe0c31955",
 		"version": "0.14.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "82eb9a02c1a06413e0bc29974a1a7c5580924a71"
 	},
-	"recordedAt": "2026-11-29T11:56:30.025Z",
+	"recordedAt": "2026-11-30T13:38:41.088Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -25,199 +25,199 @@
 					"id": "680ec2fd2d",
 					"dimension": "behaviour",
 					"check": "click button \" 1\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "dc9a7f8cbf",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "efe7fbcae4",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #3",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "19f9c53333",
 					"dimension": "behaviour",
 					"check": "click button \" 0\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "3036c9a9f0",
 					"dimension": "behaviour",
 					"check": "click button \" 2\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "2544511984",
 					"dimension": "behaviour",
 					"check": "click button \" 0\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "8663baffc8",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #4",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "a2a07d00cb",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #5",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "30b6b6910e",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #6",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "691ed1771e",
 					"dimension": "behaviour",
 					"check": "click button \" 0\" #3",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "2e96898199",
 					"dimension": "behaviour",
 					"check": "not exercised: button \"2\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "6e4bba1836",
 					"dimension": "behaviour",
 					"check": "not exercised: button \"3\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "24728da5b7",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Learning Rust as a JavaScript developer The borrow checker is your friend Read more... javascript rust\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "27d4e3db26",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"programming\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "656bd7984d",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"web\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "048897cd56",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"teams\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "32961cdb85",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"dragons\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "8b4b916df6",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"javascript\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "c593ad05d4",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"devops\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "0f08723625",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"writing\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "2a8edb37b8",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"history\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "0afe90e305",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"debugging\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "a9cf4b12ce",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"css\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "5bc9a8992d",
 					"dimension": "behaviour",
 					"check": "click button \"1\", in the layout shared with /profile/ada",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "0112f73144",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Conduit\", shared with /profile/ada",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "76fcb3a9f8",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Home\", shared with /profile/ada",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "4de39f9df2",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Sign in\", shared with /profile/ada",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "8a0a99bc1b",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Sign up\", shared with /profile/ada",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "9d7a8602f7",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Conduit\" #2, shared with /profile/ada",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "2524191e88",
-					"dimension": "navigation",
-					"check": "in place from /profile/ada: <html> class and data-* attributes, against the old app reached the same way",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "fb9a237200",
-					"dimension": "rendered",
-					"check": "fresh load: <html> class and data-* attributes",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "05ffb6c8dc",
 					"dimension": "navigation",
 					"check": "in place from /profile/ada: layout during the swap",
 					"viewport": "desktop",
-					"lastSeen": "2026-11-26T12:31:07.925Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "2524191e88",
+					"dimension": "navigation",
+					"check": "in place from /profile/ada: <html> class and data-* attributes, against the old app reached the same way",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "fb9a237200",
+					"dimension": "rendered",
+					"check": "fresh load: <html> class and data-* attributes",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				}
 			],
 			"weight": {
-				"downloaded": 95613,
-				"executed": 68423
+				"downloaded": 95632,
+				"executed": 68752
 			},
 			"owner": "markless-migrate realworld port (thejackshelton)"
 		},
@@ -228,115 +228,115 @@
 					"id": "507d1a6ba9",
 					"dimension": "behaviour",
 					"check": "click button \" Follow linus\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "f817a4e0a4",
 					"dimension": "behaviour",
 					"check": "click button \" Favorite Article (1)\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "6f824ba855",
 					"dimension": "behaviour",
 					"check": "click button \" Follow linus\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "0714e718f2",
 					"dimension": "behaviour",
 					"check": "click button \" Favorite Article (1)\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "9893496855",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Follow linus\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "89b840d732",
 					"dimension": "a11y",
 					"check": "press Space on button \" Follow linus\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "7f2bc4b7dd",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Favorite Article (1)\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "b814c66e81",
 					"dimension": "a11y",
 					"check": "press Space on button \" Favorite Article (1)\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "26a63e351f",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Follow linus\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "b3fccc22de",
 					"dimension": "a11y",
 					"check": "press Space on button \" Follow linus\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "ee96c3ef05",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Favorite Article (1)\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "ee3fbc5c09",
 					"dimension": "a11y",
 					"check": "press Space on button \" Favorite Article (1)\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "7b388547d6",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: URL",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "89923c679c",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: <body> attributes",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "7a54177ee4",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: DOM",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "57ca734678",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: computed styles of html, body, footer, h1, button",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "bd8399b504",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "4b72a3a58c",
 					"dimension": "rendered",
 					"check": "fresh load: <html> class and data-* attributes",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				}
 			],
 			"weight": {
-				"downloaded": 92870,
-				"executed": 77466
+				"downloaded": 92887,
+				"executed": 77578
 			},
 			"owner": "markless-migrate realworld port (thejackshelton)"
 		},
@@ -347,122 +347,122 @@
 					"id": "25066bb0c1",
 					"dimension": "behaviour",
 					"check": "click button \" Follow ada\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "eac1bbf62c",
 					"dimension": "behaviour",
 					"check": "click button \" 1\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "0b179abbf7",
+					"dimension": "behaviour",
+					"check": "click button \" 2\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "9ed0f4180f",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "21b65b8db8",
 					"dimension": "behaviour",
 					"check": "click button \" 0\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "4ba809d752",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #3",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "51b7604b74",
+					"dimension": "behaviour",
+					"check": "click button \" 1\" #4",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "2aec340d6f",
 					"dimension": "behaviour",
 					"check": "click button \" 0\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "4aa0d1d808",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #5",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "9643f8bb31",
+					"dimension": "behaviour",
+					"check": "click button \"1\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "d8ae71c30d",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Conduit\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "52ffd4d415",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Home\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "c51b780d5c",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Sign in\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "2a8723b31a",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Sign up\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "d7a4a7c782",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Conduit\" #2",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "2589263be3",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"1\" (desktop)",
+					"viewport": "desktop",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "96387818f2",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"1\" (4x CPU, mobile)",
+					"viewport": "mobile",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "6730c2b66b",
+					"dimension": "navigation",
+					"check": "back to /profile/ada after going in place from /profile/ada to /: <body> attributes",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "e86f308278",
 					"dimension": "behaviour",
 					"check": "click button \" 2\" #2",
 					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "9643f8bb31",
-					"dimension": "behaviour",
-					"check": "click button \"1\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "d8ae71c30d",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Conduit\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "52ffd4d415",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Home\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "c51b780d5c",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Sign in\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "2a8723b31a",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Sign up\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "d7a4a7c782",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Conduit\" #2",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "3a61f9745c",
-					"dimension": "responsiveness",
-					"check": "first interaction with button \"1\" (desktop)",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "0ec925331a",
-					"dimension": "responsiveness",
-					"check": "first interaction with button \"1\" (4x CPU, mobile)",
-					"viewport": "mobile",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "6730c2b66b",
-					"dimension": "navigation",
-					"check": "back to /profile/ada after going in place from /profile/ada to /: <body> attributes",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "0b179abbf7",
-					"dimension": "behaviour",
-					"check": "click button \" 2\"",
-					"lastSeen": "2026-11-28T11:44:28.494Z"
-				},
-				{
-					"id": "51b7604b74",
-					"dimension": "behaviour",
-					"check": "click button \" 1\" #4",
-					"lastSeen": "2026-11-28T11:44:28.494Z"
 				}
 			],
 			"weight": {
-				"downloaded": 98496,
-				"executed": 69615
+				"downloaded": 98515,
+				"executed": 69335
 			},
 			"owner": "markless-migrate realworld port (thejackshelton)"
 		},
@@ -473,13 +473,82 @@
 					"id": "2fc9513a9f",
 					"dimension": "behaviour",
 					"check": "click button \" 1\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "4d054771c5",
 					"dimension": "behaviour",
 					"check": "click button \" 0\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "e0ef16aff3",
+					"dimension": "behaviour",
+					"check": "click button \" 2\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "1ef139099f",
+					"dimension": "a11y",
+					"check": "press Space on button \" 1\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "1290f5de84",
+					"dimension": "a11y",
+					"check": "press Enter on button \" 0\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "f7f860028d",
+					"dimension": "a11y",
+					"check": "press Space on button \" 0\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "38bd03ccc5",
+					"dimension": "a11y",
+					"check": "press Space on button \" 2\"",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "a48a569f86",
+					"dimension": "navigation",
+					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): DOM",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "2633edc9e7",
+					"dimension": "navigation",
+					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): screenshot",
+					"viewport": "desktop",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "af4b9eb7b6",
+					"dimension": "navigation",
+					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): layout during the swap",
+					"viewport": "desktop",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "392b29fe07",
+					"dimension": "navigation",
+					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here), then clicking button \"1\": DOM",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "41a41fbe6a",
+					"dimension": "navigation",
+					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here), then clicking button \"1\": screenshot",
+					"viewport": "desktop",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
+				},
+				{
+					"id": "4c21d84f95",
+					"dimension": "rendered",
+					"check": "fresh load: <html> class and data-* attributes",
+					"lastSeen": "2026-11-30T13:38:41.088Z"
 				},
 				{
 					"id": "5888758655",
@@ -494,33 +563,9 @@
 					"lastSeen": "2026-11-29T11:56:30.025Z"
 				},
 				{
-					"id": "1ef139099f",
-					"dimension": "a11y",
-					"check": "press Space on button \" 1\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "1290f5de84",
-					"dimension": "a11y",
-					"check": "press Enter on button \" 0\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "f7f860028d",
-					"dimension": "a11y",
-					"check": "press Space on button \" 0\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
 					"id": "74a881f070",
 					"dimension": "a11y",
 					"check": "press Enter on button \" 2\"",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "38bd03ccc5",
-					"dimension": "a11y",
-					"check": "press Space on button \" 2\"",
 					"lastSeen": "2026-11-29T11:56:30.025Z"
 				},
 				{
@@ -564,62 +609,11 @@
 					"check": "navigation from link \"Global Feed\" (4x CPU, mobile)",
 					"viewport": "mobile",
 					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "a48a569f86",
-					"dimension": "navigation",
-					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): DOM",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "2633edc9e7",
-					"dimension": "navigation",
-					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): screenshot",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "af4b9eb7b6",
-					"dimension": "navigation",
-					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): layout during the swap",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "392b29fe07",
-					"dimension": "navigation",
-					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here), then clicking button \"1\": DOM",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "41a41fbe6a",
-					"dimension": "navigation",
-					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here), then clicking button \"1\": screenshot",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "4c21d84f95",
-					"dimension": "rendered",
-					"check": "fresh load: <html> class and data-* attributes",
-					"lastSeen": "2026-11-29T11:56:30.025Z"
-				},
-				{
-					"id": "e0ef16aff3",
-					"dimension": "behaviour",
-					"check": "click button \" 2\"",
-					"lastSeen": "2026-11-28T11:44:28.494Z"
-				},
-				{
-					"id": "24a549c926",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Sign up\", shared with /article/Notes-from-a-hackathon-16449bd5",
-					"lastSeen": "2026-11-23T12:36:08.842Z"
 				}
 			],
 			"weight": {
-				"downloaded": 99817,
-				"executed": 71979
+				"downloaded": 99836,
+				"executed": 71651
 			},
 			"owner": "markless-migrate realworld port (thejackshelton)"
 		}

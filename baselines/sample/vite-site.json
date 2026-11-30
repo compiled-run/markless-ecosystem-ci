@@ -2,14 +2,14 @@
 	"suite": "vite-site",
 	"lane": "sample",
 	"markless": {
-		"sha": "244dc43385fdb388abf5e8bb4df44acfb2a72c96",
+		"sha": "5a115b0d51beec1a36b4a9e6ae33698fe0c31955",
 		"version": "0.14.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-11-29T11:56:25.684Z",
+	"recordedAt": "2026-11-30T13:38:42.689Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -22,39 +22,39 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "1080405742",
+					"id": "d5ad30131e",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
-					"id": "5c33ff5eae",
+					"id": "368961cd12",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "70e5627b8b",
 					"dimension": "navigation",
 					"check": "in place from /ar/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "d70a030937",
 					"dimension": "navigation",
 					"check": "in place from /ar/, then clicking button \"Book a walk\": DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "e8aeb480ef",
 					"dimension": "navigation",
 					"check": "back to / after going in place from / to /ar/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				}
 			],
 			"weight": {
-				"downloaded": 77314,
-				"executed": 55782
+				"downloaded": 77336,
+				"executed": 55641
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		},
@@ -62,38 +62,45 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "ec5c16c673",
+					"id": "5aa3fdf1ca",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "1ded089305",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
+				},
+				{
+					"id": "d662ce3014",
+					"dimension": "responsiveness",
+					"check": "navigation from link \"Home\" (4x CPU, mobile)",
+					"viewport": "mobile",
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "6e3a8d9346",
 					"dimension": "navigation",
 					"check": "in place from /fr/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "ef2cb0f583",
 					"dimension": "navigation",
 					"check": "forward to /about/ after going back to /fr/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "1ee7d39826",
 					"dimension": "navigation",
 					"check": "back to /about/ after going in place from /about/ to /fr/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				}
 			],
 			"weight": {
-				"downloaded": 77709,
+				"downloaded": 77731,
 				"executed": 25339
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
@@ -102,53 +109,53 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "df2de06b77",
+					"id": "edf7f9b14a",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
-					"id": "7d31b9b1ff",
+					"id": "f607865b54",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "040f84f142",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "762db4eab5",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "303db05a2b",
 					"dimension": "navigation",
 					"check": "in place from /: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "8ce2c8e016",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "aad2e417ba",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				}
 			],
 			"weight": {
-				"downloaded": 70536,
-				"executed": 44370
+				"downloaded": 70558,
+				"executed": 44146
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		},
@@ -156,39 +163,39 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "b33f615c58",
+					"id": "4380c6586b",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
-					"id": "61bacb8f80",
+					"id": "81cab9290a",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "ef7ea9c42b",
 					"dimension": "navigation",
 					"check": "back to /fr/ after going in place from /fr/ to /about/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "6c442dbb62",
 					"dimension": "navigation",
 					"check": "in place from /about/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				},
 				{
 					"id": "1a4be05e1b",
 					"dimension": "navigation",
 					"check": "forward to /fr/ after going back to /about/: DOM",
-					"lastSeen": "2026-11-29T11:56:25.684Z"
+					"lastSeen": "2026-11-30T13:38:42.689Z"
 				}
 			],
 			"weight": {
-				"downloaded": 70538,
-				"executed": 44146
+				"downloaded": 70560,
+				"executed": 44263
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		}
