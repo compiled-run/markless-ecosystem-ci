@@ -2,14 +2,14 @@
 	"suite": "next-dashboard",
 	"lane": "full",
 	"markless": {
-		"sha": "65a2ddbf3fe79d7ea5b5da2ab8be4679eb801e64",
+		"sha": "58ca54907f955b2e8b4a613acde21c3a13254798",
 		"version": "0.15.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-03T02:14:09.549Z",
+	"recordedAt": "2026-12-04T04:37:50.030Z",
 	"steps": {
 		"install": "pass",
 		"build": "fail",

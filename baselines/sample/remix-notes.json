@@ -2,14 +2,14 @@
 	"suite": "remix-notes",
 	"lane": "sample",
 	"markless": {
-		"sha": "65a2ddbf3fe79d7ea5b5da2ab8be4679eb801e64",
+		"sha": "58ca54907f955b2e8b4a613acde21c3a13254798",
 		"version": "0.15.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-03T02:13:52.171Z",
+	"recordedAt": "2026-12-04T04:16:34.862Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -23,7 +23,7 @@
 			"failures": [],
 			"weight": {
 				"downloaded": 94665,
-				"executed": 12612
+				"executed": 12713
 			}
 		},
 		"/ as signed-in": {
@@ -39,7 +39,7 @@
 			"failures": [],
 			"weight": {
 				"downloaded": 82345,
-				"executed": 45156
+				"executed": 44926
 			}
 		},
 		"/notes as signed-in": {
@@ -49,7 +49,7 @@
 					"id": "9269030c02",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2026-12-03T02:13:52.171Z"
+					"lastSeen": "2026-12-04T04:16:34.862Z"
 				}
 			],
 			"weight": {
@@ -63,7 +63,7 @@
 			"failures": [],
 			"weight": {
 				"downloaded": 82345,
-				"executed": 45156
+				"executed": 12866
 			}
 		},
 		"/notes/cmvcee9oe0002ag8afyyiylz8 as signed-in": {
@@ -73,13 +73,13 @@
 					"id": "7f6b17fe56",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2026-12-03T02:13:52.171Z"
+					"lastSeen": "2026-12-04T04:16:34.862Z"
 				},
 				{
 					"id": "de1a7cd72c",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Delete\"",
-					"lastSeen": "2026-12-03T02:13:52.171Z"
+					"lastSeen": "2026-12-04T04:16:34.862Z"
 				}
 			],
 			"weight": {

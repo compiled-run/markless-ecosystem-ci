@@ -2,14 +2,14 @@
 	"suite": "htmx-org",
 	"lane": "full",
 	"markless": {
-		"sha": "65a2ddbf3fe79d7ea5b5da2ab8be4679eb801e64",
+		"sha": "58ca54907f955b2e8b4a613acde21c3a13254798",
 		"version": "0.15.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "82eb9a02c1a06413e0bc29974a1a7c5580924a71"
 	},
-	"recordedAt": "2026-12-03T02:15:43.424Z",
+	"recordedAt": "2026-12-04T04:16:36.304Z",
 	"steps": {
 		"install": "pass",
 		"build": "fail",

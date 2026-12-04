@@ -2,14 +2,14 @@
 	"suite": "vite-dev",
 	"lane": "sample",
 	"markless": {
-		"sha": "65a2ddbf3fe79d7ea5b5da2ab8be4679eb801e64",
+		"sha": "58ca54907f955b2e8b4a613acde21c3a13254798",
 		"version": "0.15.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-03T02:13:53.056Z",
+	"recordedAt": "2026-12-04T04:16:31.940Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -26,14 +26,252 @@
 					"dimension": "css",
 					"check": "computed style of generic (body/div)",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "a498098a35",
 					"dimension": "css",
 					"check": "computed style of generic (body/div)",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "15ffb48803",
+					"dimension": "css",
+					"check": "computed style in viewport width 639px: generic (body/div)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "00eab69d11",
+					"dimension": "css",
+					"check": "computed style in viewport width 639px: generic (body/div)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "c93bbefb23",
+					"dimension": "visual",
+					"check": "screenshot in viewport width 639px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "1294dd3fe7",
+					"dimension": "visual",
+					"check": "screenshot in viewport width 640px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "9c14fc7969",
+					"dimension": "visual",
+					"check": "screenshot in viewport width 1439px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "69bd942ac5",
+					"dimension": "css",
+					"check": "computed style in viewport width 1440px: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "daae07f46b",
+					"dimension": "css",
+					"check": "computed style in viewport width 1440px: generic (body/section)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "11241c2692",
+					"dimension": "css",
+					"check": "computed style in viewport width 1440px: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b8d28441f3",
+					"dimension": "visual",
+					"check": "screenshot in viewport width 1440px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e45d195c5c",
+					"dimension": "css",
+					"check": "computed style in viewport width 959px: generic (body/div)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ec7fa8bda7",
+					"dimension": "css",
+					"check": "computed style in viewport width 959px: generic (body/section)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "f6ad5c7f42",
+					"dimension": "css",
+					"check": "computed style in viewport width 959px: generic (body/div)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "952ba54863",
+					"dimension": "css",
+					"check": "computed style in viewport width 959px: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ecc633ed64",
+					"dimension": "css",
+					"check": "computed style in viewport width 959px: generic (body/section)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "63136f8df9",
+					"dimension": "css",
+					"check": "computed style in viewport width 959px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "1a5c6da764",
+					"dimension": "visual",
+					"check": "screenshot in viewport width 959px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "5a86cf007a",
+					"dimension": "css",
+					"check": "computed style in viewport width 960px: generic (body/section)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "088f050450",
+					"dimension": "css",
+					"check": "computed style in viewport width 960px: generic (body/div)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "1f474cc69b",
+					"dimension": "css",
+					"check": "computed style in viewport width 960px: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "47ff668d5b",
+					"dimension": "css",
+					"check": "computed style in viewport width 960px: generic (body/div)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "3f700ee6f4",
+					"dimension": "css",
+					"check": "computed style in viewport width 960px: generic (body/section)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "61f8f30153",
+					"dimension": "css",
+					"check": "computed style in viewport width 960px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "6dbf43e0a6",
+					"dimension": "visual",
+					"check": "screenshot in viewport width 960px",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "bc60c28de3",
+					"dimension": "css",
+					"check": "computed style in :hover on .link[data-v-fa76074b]: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "5316079450",
+					"dimension": "css",
+					"check": "computed style in :hover on .link[data-v-fa76074b]: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "99331889ad",
+					"dimension": "visual",
+					"check": "screenshot in :hover on .link[data-v-fa76074b]",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "80e8f3b014",
+					"dimension": "css",
+					"check": "computed style in :hover on .VPFlyout: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d1108b8ae4",
+					"dimension": "css",
+					"check": "computed style in :hover on .VPFlyout: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a2a58d0871",
+					"dimension": "visual",
+					"check": "screenshot in :hover on .VPFlyout",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "231eda2d61",
+					"dimension": "css",
+					"check": "computed style in :hover on .VPSocialLink[data-v-88df0d88]: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d36968c45e",
+					"dimension": "css",
+					"check": "computed style in :hover on .VPSocialLink[data-v-88df0d88]: canvas (body/canvas)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "157e3a0b39",
+					"dimension": "visual",
+					"check": "screenshot in :hover on .VPSocialLink[data-v-88df0d88]",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "7fa1f7b073",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"Search\" (desktop)",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "1d08e55a51",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"Search\" (4x CPU, mobile)",
+					"viewport": "mobile",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "3f2a4c2548",
@@ -61,174 +299,6 @@
 					"dimension": "css",
 					"check": "computed style in viewport width 1439px: canvas (body/canvas)",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "26916823be",
-					"dimension": "visual",
-					"check": "screenshot in viewport width 1439px",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "95ae7ddf5f",
-					"dimension": "css",
-					"check": "computed style in viewport width 1440px: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a59bcde560",
-					"dimension": "css",
-					"check": "computed style in viewport width 1440px: generic (body/section)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "d9c900b3c4",
-					"dimension": "css",
-					"check": "computed style in viewport width 1440px: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e5d36a6b90",
-					"dimension": "visual",
-					"check": "screenshot in viewport width 1440px",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "5fcc2773d5",
-					"dimension": "css",
-					"check": "computed style in viewport width 959px: generic (body/section)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "64895c9207",
-					"dimension": "css",
-					"check": "computed style in viewport width 959px: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ff67147474",
-					"dimension": "css",
-					"check": "computed style in viewport width 959px: generic (body/section)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "9c86a8729c",
-					"dimension": "css",
-					"check": "computed style in viewport width 959px: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "5ac1e1757a",
-					"dimension": "visual",
-					"check": "screenshot in viewport width 959px",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "47ff668d5b",
-					"dimension": "css",
-					"check": "computed style in viewport width 960px: generic (body/div)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "7c31223bec",
-					"dimension": "css",
-					"check": "computed style in viewport width 960px: generic (body/section)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "088f050450",
-					"dimension": "css",
-					"check": "computed style in viewport width 960px: generic (body/div)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "0bd26e4076",
-					"dimension": "css",
-					"check": "computed style in viewport width 960px: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a3a4fb3417",
-					"dimension": "css",
-					"check": "computed style in viewport width 960px: generic (body/section)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "61f8f30153",
-					"dimension": "css",
-					"check": "computed style in viewport width 960px",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "f45894591f",
-					"dimension": "visual",
-					"check": "screenshot in viewport width 960px",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "c85ff520a0",
-					"dimension": "css",
-					"check": "computed style in :hover on .link[data-v-fa76074b]: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ffbf29e5e7",
-					"dimension": "css",
-					"check": "computed style in :hover on .link[data-v-fa76074b]: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "3347c04501",
-					"dimension": "visual",
-					"check": "screenshot in :hover on .link[data-v-fa76074b]",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e6b87710ab",
-					"dimension": "visual",
-					"check": "screenshot in :hover on .VPFlyout",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "2f94b21326",
-					"dimension": "visual",
-					"check": "screenshot in :hover on .VPSocialLink[data-v-88df0d88]",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "7fa1f7b073",
-					"dimension": "responsiveness",
-					"check": "first interaction with button \"Search\" (desktop)",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "1d08e55a51",
-					"dimension": "responsiveness",
-					"check": "first interaction with button \"Search\" (4x CPU, mobile)",
-					"viewport": "mobile",
 					"lastSeen": "2026-12-03T02:13:53.056Z"
 				},
 				{
@@ -266,27 +336,6 @@
 					"lastSeen": "2026-11-30T13:38:34.018Z"
 				},
 				{
-					"id": "15ffb48803",
-					"dimension": "css",
-					"check": "computed style in viewport width 639px: generic (body/div)",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "00eab69d11",
-					"dimension": "css",
-					"check": "computed style in viewport width 639px: generic (body/div)",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "2024ae4e1a",
-					"dimension": "visual",
-					"check": "screenshot in viewport width 639px",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
 					"id": "5803affca2",
 					"dimension": "visual",
 					"check": "screenshot in viewport width 1023px",
@@ -304,20 +353,6 @@
 					"id": "4c7a9321b3",
 					"dimension": "visual",
 					"check": "screenshot in viewport width 1024px",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "e45d195c5c",
-					"dimension": "css",
-					"check": "computed style in viewport width 959px: generic (body/div)",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "f6ad5c7f42",
-					"dimension": "css",
-					"check": "computed style in viewport width 959px: generic (body/div)",
 					"viewport": "desktop",
 					"lastSeen": "2026-11-30T13:38:34.018Z"
 				},
@@ -352,13 +387,6 @@
 					"lastSeen": "2026-11-28T11:44:25.281Z"
 				},
 				{
-					"id": "1294dd3fe7",
-					"dimension": "visual",
-					"check": "screenshot in viewport width 640px",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-28T11:44:25.281Z"
-				},
-				{
 					"id": "afd45910d5",
 					"dimension": "behaviour",
 					"check": "click link \"Guide\" #2",
@@ -377,49 +405,169 @@
 					"lastSeen": "2026-11-28T11:44:25.281Z"
 				},
 				{
-					"id": "f23e021dc9",
-					"dimension": "css",
-					"check": "computed style in :hover on .VPFlyout: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
-					"id": "2fd955f4ba",
-					"dimension": "css",
-					"check": "computed style in :hover on .VPSocialLink[data-v-88df0d88]: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
-					"id": "340a8972fe",
-					"dimension": "css",
-					"check": "computed style in :hover on .VPSocialLink[data-v-88df0d88]: canvas (body/canvas)",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
 					"id": "c0987ad400",
 					"dimension": "behaviour",
 					"check": "click button \"v8.3.4\"",
 					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
-					"id": "63136f8df9",
-					"dimension": "css",
-					"check": "computed style in viewport width 959px",
-					"viewport": "desktop",
-					"lastSeen": "2026-11-26T12:30:59.742Z"
 				}
 			],
 			"weight": {
 				"downloaded": 113917,
-				"executed": 119159
+				"executed": 119144
 			},
 			"owner": "markless-migrate vite-dev port (thejackshelton)"
 		},
 		"/config/build-options": {
 			"ok": false,
 			"failures": [
+				{
+					"id": "13ab74e081",
+					"dimension": "behaviour",
+					"check": "click button \"Close banner\", then follow link \"Build Options\" (step 2 of 3: follow link \"Build Options\" after use 1)",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "037521f7e7",
+					"dimension": "behaviour",
+					"check": "click link \"build.target\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "bcc8fc719d",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Skip to content\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "f65c0940f8",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.ssrManifest\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "cfaa724a5a",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.ssr\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "18dfadd6e6",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.emitAssets\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e813c87b8e",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.ssrEmitAssets\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a2e6784bb8",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.minify\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "28a6a640e9",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.terserOptions\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "848284f636",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.write\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "5d94010b0b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.emptyOutDir\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ce15bdca03",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.copyPublicDir\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "569282377b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.reportCompressedSize\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a8e9727bce",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.chunkSizeWarningLimit\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e97282e9c2",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"build.watch\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e4897cb390",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Previous page Server Options\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "cc07d1695b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Next page Preview Options\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "60826376e8",
+					"dimension": "behaviour",
+					"check": "not exercised: switch \"Switch to dark theme\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b9b05ab48c",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"Copy code\" (4x CPU, mobile)",
+					"viewport": "mobile",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "083105608b",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"Copy code\" #2 (4x CPU, mobile)",
+					"viewport": "mobile",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d96e53ed77",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"Copy code\" #5 (4x CPU, mobile)",
+					"viewport": "mobile",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "9fc3656d5c",
+					"dimension": "responsiveness",
+					"check": "first interaction with button \"Copy code\" #7 (4x CPU, mobile)",
+					"viewport": "mobile",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d9a1be381d",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Change language\", shared with /",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "be5550183e",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Config\", shared with /",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
 				{
 					"id": "847352946c",
 					"dimension": "behaviour",
@@ -445,96 +593,6 @@
 					"lastSeen": "2026-12-03T02:13:53.056Z"
 				},
 				{
-					"id": "f65c0940f8",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.ssrManifest\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "cfaa724a5a",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.ssr\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "18dfadd6e6",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.emitAssets\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e813c87b8e",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.ssrEmitAssets\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a2e6784bb8",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.minify\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "28a6a640e9",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.terserOptions\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "848284f636",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.write\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "5d94010b0b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.emptyOutDir\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ce15bdca03",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.copyPublicDir\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "569282377b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.reportCompressedSize\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a8e9727bce",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.chunkSizeWarningLimit\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e97282e9c2",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"build.watch\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e4897cb390",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Previous page Server Options\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "cc07d1695b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Next page Preview Options\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "60826376e8",
-					"dimension": "behaviour",
-					"check": "not exercised: switch \"Switch to dark theme\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
 					"id": "4756c4ab9c",
 					"dimension": "responsiveness",
 					"check": "first interaction with button \"Copy code\" #4 (desktop)",
@@ -545,13 +603,6 @@
 					"id": "5bc997e283",
 					"dimension": "responsiveness",
 					"check": "first interaction with button \"Copy code\" #4 (4x CPU, mobile)",
-					"viewport": "mobile",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "f0aa0d07e3",
-					"dimension": "responsiveness",
-					"check": "first interaction with button \"Copy code\" #7 (4x CPU, mobile)",
 					"viewport": "mobile",
 					"lastSeen": "2026-12-03T02:13:53.056Z"
 				},
@@ -584,12 +635,6 @@
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Vite\", shared with /",
 					"lastSeen": "2026-12-01T21:01:54.307Z"
-				},
-				{
-					"id": "bcc8fc719d",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Skip to content\"",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
 				},
 				{
 					"id": "ac58fff195",
@@ -633,12 +678,6 @@
 					"id": "88f81da675",
 					"dimension": "behaviour",
 					"check": "not exercised: button \"Search\", shared with /",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "d9a1be381d",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Change language\", shared with /",
 					"lastSeen": "2026-11-30T13:38:34.018Z"
 				},
 				{
@@ -693,12 +732,6 @@
 					"id": "65f87a9391",
 					"dimension": "behaviour",
 					"check": "not exercised: button (after click button \"Copy code\" #5)",
-					"lastSeen": "2026-11-29T11:56:26.833Z"
-				},
-				{
-					"id": "be5550183e",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Config\", shared with /",
 					"lastSeen": "2026-11-29T11:56:26.833Z"
 				},
 				{
@@ -790,36 +823,11 @@
 					"dimension": "behaviour",
 					"check": "click button \"v8.3.4\", in the layout shared with /",
 					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
-					"id": "43a842092c",
-					"dimension": "behaviour",
-					"check": "click link \"Server Options\"",
-					"lastSeen": "2026-11-26T12:30:59.742Z"
-				},
-				{
-					"id": "7a9f1801d8",
-					"dimension": "behaviour",
-					"check": "not exercised: link (after click button \"Close banner\")",
-					"lastSeen": "2026-11-26T12:30:59.742Z"
-				},
-				{
-					"id": "83ba0b5477",
-					"dimension": "behaviour",
-					"check": "not exercised: link #4 (after click button \"Config\")",
-					"lastSeen": "2026-11-26T12:30:59.742Z"
-				},
-				{
-					"id": "d96e53ed77",
-					"dimension": "responsiveness",
-					"check": "first interaction with button \"Copy code\" #5 (4x CPU, mobile)",
-					"viewport": "mobile",
-					"lastSeen": "2026-11-26T12:30:59.742Z"
 				}
 			],
 			"weight": {
 				"downloaded": 78966,
-				"executed": 21834
+				"executed": 21891
 			},
 			"owner": "markless-migrate vite-dev port (thejackshelton)"
 		},
@@ -827,232 +835,334 @@
 			"ok": false,
 			"failures": [
 				{
+					"id": "bac47c9b8c",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Guide\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "57f2d5c4b8",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"APIs\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
 					"id": "4d3af90430",
 					"dimension": "behaviour",
 					"check": "not exercised: button \"Environment API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "1e12121fbb",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Getting Started\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "b66bdd66ab",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Philosophy\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "1c72416ba5",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Why Vite\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "f44f0e6e8d",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Features\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "c69dcc3541",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"CLI\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "70031bd1e0",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Using Plugins\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "2f1ac32a4c",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Dependency Pre-Bundling\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "1cad3c5a67",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Static Asset Handling\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "3e5bae610f",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Building for Production\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "78d4422958",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Deploying a Static Site\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "2533438eaa",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Env Variables and Modes\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "665da031af",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Server-Side Rendering (SSR)\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "b596cebe58",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Backend Integration\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "45bcaccb78",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Troubleshooting\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "c5173fd1c5",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Performance\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "d2c0a3f554",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Migration from v7\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "a8982533d7",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Breaking Changes\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "ec2374c621",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Plugin API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "dbad53753a",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"HMR API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "41465efb59",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"JavaScript API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "001b172143",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Config Reference\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "3e856d9083",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Introduction\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "502816a6b8",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Environment Instances\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "2c2c26b6f5",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Plugins\" #2",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "75e747bbba",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Frameworks\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "4f6a7613f1",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Runtimes\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "46a9450cba",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Overview\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "2d4c16a8eb",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Browser Support\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "d07bff0cfc",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Trying Vite Online\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "2114501f34",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Scaffolding Your First Vite Project\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "088a1b6235",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Community Templates\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "c4c11cf472",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Manual Installation\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "3277faa0b3",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"index.html and Project Root\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "348dc72eb7",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Command Line Interface\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "ceaf15c271",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Using Unreleased Commits\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "66b01b5409",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Community\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "317eeb2270",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Next page Philosophy\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e0289c61a0",
+					"dimension": "behaviour",
+					"check": "not exercised: switch \"Switch to dark theme\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d699dd375b",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #9 (after click summary \"Using create vite with command line options\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e24fb50597",
+					"dimension": "behaviour",
+					"check": "not exercised: radio \"Deno\" #4 (after click summary \"Using create vite with command line options\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "84e2bc570d",
+					"dimension": "behaviour",
+					"check": "not exercised: radio \"npm\" #5 (after click summary \"Using create vite with command line options\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "336d435b73",
+					"dimension": "behaviour",
+					"check": "not exercised: radio \"Yarn\" #5 (after click summary \"Using create vite with command line options\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "c4ee341c56",
+					"dimension": "behaviour",
+					"check": "not exercised: radio \"pnpm\" #5 (after click summary \"Using create vite with command line options\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "144170e1bd",
+					"dimension": "behaviour",
+					"check": "not exercised: radio \"Bun\" #5 (after click summary \"Using create vite with command line options\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "1b1396ce44",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Team\" (after click button \"Resources\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e482b77ff1",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Blog\" (after click button \"Resources\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "7f5da5a285",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Acknowledgements\" (after click button \"Resources\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "dfa27a4dd6",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Releases\" #2 (after click button \"Resources\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "6eb0f51d68",
+					"dimension": "behaviour",
+					"check": "not exercised: button (after click button \"Search\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "47d4bb5c57",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Display detailed list\" (after click button \"Search\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "01cb295544",
+					"dimension": "behaviour",
+					"check": "not exercised: searchbox (after click button \"Search\")",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "0653920a91",
+					"dimension": "a11y",
+					"check": "press Enter on link \"Config\", in the layout shared with /live",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "91446d4acc",
@@ -1073,12 +1183,6 @@
 					"lastSeen": "2026-12-03T02:13:53.056Z"
 				},
 				{
-					"id": "e0289c61a0",
-					"dimension": "behaviour",
-					"check": "not exercised: switch \"Switch to dark theme\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
 					"id": "78c3048c6d",
 					"dimension": "behaviour",
 					"check": "not exercised: radio \"npm\" (after click radio \"Yarn\")",
@@ -1091,106 +1195,10 @@
 					"lastSeen": "2026-12-03T02:13:53.056Z"
 				},
 				{
-					"id": "d699dd375b",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #9 (after click summary \"Using create vite with command line options\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e24fb50597",
-					"dimension": "behaviour",
-					"check": "not exercised: radio \"Deno\" #4 (after click summary \"Using create vite with command line options\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "84e2bc570d",
-					"dimension": "behaviour",
-					"check": "not exercised: radio \"npm\" #5 (after click summary \"Using create vite with command line options\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "336d435b73",
-					"dimension": "behaviour",
-					"check": "not exercised: radio \"Yarn\" #5 (after click summary \"Using create vite with command line options\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "c4ee341c56",
-					"dimension": "behaviour",
-					"check": "not exercised: radio \"pnpm\" #5 (after click summary \"Using create vite with command line options\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "144170e1bd",
-					"dimension": "behaviour",
-					"check": "not exercised: radio \"Bun\" #5 (after click summary \"Using create vite with command line options\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "1b1396ce44",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Team\" (after click button \"Resources\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e482b77ff1",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Blog\" (after click button \"Resources\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "7f5da5a285",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Acknowledgements\" (after click button \"Resources\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "dfa27a4dd6",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Releases\" #2 (after click button \"Resources\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "6eb0f51d68",
-					"dimension": "behaviour",
-					"check": "not exercised: button (after click button \"Search\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "47d4bb5c57",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Display detailed list\" (after click button \"Search\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "01cb295544",
-					"dimension": "behaviour",
-					"check": "not exercised: searchbox (after click button \"Search\")",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
 					"id": "2fb1e54386",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Guide\", shared with /live",
 					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "0653920a91",
-					"dimension": "a11y",
-					"check": "press Enter on link \"Config\", in the layout shared with /live",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "bac47c9b8c",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Guide\"",
-					"lastSeen": "2026-12-01T21:01:54.307Z"
-				},
-				{
-					"id": "57f2d5c4b8",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"APIs\"",
-					"lastSeen": "2026-12-01T21:01:54.307Z"
 				},
 				{
 					"id": "2e25a5e5a9",
@@ -1269,23 +1277,701 @@
 					"dimension": "behaviour",
 					"check": "not exercised: link \"mastodon\", shared with /live",
 					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
-					"id": "d62ffe003d",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Config\", shared with /live",
-					"lastSeen": "2026-11-26T12:30:59.742Z"
 				}
 			],
 			"weight": {
 				"downloaded": 78966,
-				"executed": 21834
+				"executed": 21611
 			},
 			"owner": "markless-migrate vite-dev port (thejackshelton)"
 		},
 		"/guide/features": {
 			"ok": false,
 			"failures": [
+				{
+					"id": "42fbc9faed",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #3",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d30076d217",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #5",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "0acdd20d63",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #8",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4e0a069fd6",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #14",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "298976cf76",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #15",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e87dc1a93e",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #16",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "463085da88",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #34",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "75ab5fc64d",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #35",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "13280dfa6d",
+					"dimension": "behaviour",
+					"check": "click button \"Copy code\" #36",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d237fcec7a",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Close banner\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "2b30bff607",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Resources\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "488605d0b1",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"v8.3.4\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "1410fd896c",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Search\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4a0d860329",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Change language\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "3a682560df",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Introduction\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "598ab625d8",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Guide\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "c3ebf294a9",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"APIs\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ea7501761e",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Environment API\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "2931817d7d",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #41",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ed7f3d0369",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #42",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4b45f7bfc3",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #43",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b67bf88a97",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #44",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "cf2b516889",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #45",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "3fdf34c530",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #46",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "22d71e2926",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #47",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a5323c8c28",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #48",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "f4e924f48b",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #49",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "495ec0a580",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #50",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "12e0969ba1",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #51",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "0ff2e8c54c",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #52",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "9b6bec73de",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #53",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "afe5c2771a",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #54",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4754a787ec",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #55",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "c4d895d23a",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"Copy code\" #56",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "6185426c57",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Skip to content\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "6f8bcf01ec",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Vite\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b329cdfc43",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Guide\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "cb356a4195",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Config\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "37e0f024ef",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Plugins\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "83111eeded",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Getting Started\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a2731e707f",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Philosophy\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "2305e4f67e",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Why Vite\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b93cd56f5e",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Features\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "aae84a94dc",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"CLI\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b039f11824",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Using Plugins\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "3457586614",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Dependency Pre-Bundling\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "6f152bb1bd",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Static Asset Handling\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "0b42da5a17",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Building for Production\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "6f6c17358d",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Deploying a Static Site\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e468009aec",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Env Variables and Modes\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "74dfd16f10",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Server-Side Rendering (SSR)\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "197aa34eee",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Backend Integration\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "acf5029afd",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Troubleshooting\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a68037f528",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Performance\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "92c069d8e2",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Migration from v7\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "df41d7fdf3",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Breaking Changes\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "bcb42c3aba",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Plugin API\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "098d05e078",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"HMR API\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "41d2221699",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"JavaScript API\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "f8bf13cad7",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Config Reference\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "5a2f7f682b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Introduction\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "92797f8048",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Environment Instances\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "fca0f36d71",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Plugins\" #2",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "66ccffc07b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Frameworks\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "c41ec0c3c8",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Runtimes\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b43e455f1f",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"npm Dependency Resolving and Pre-Bundling\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "8b140f9e27",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Hot Module Replacement\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "160259b46a",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"TypeScript\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "6476e64616",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Transpile Only\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "88017ffeb0",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"TypeScript Compiler Options\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ac88c47696",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Client Types\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "bb0f557624",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"HTML\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "cc7182b618",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Frameworks\" #2",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "c5e64c8d9f",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"JSX\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "5102ba7bf3",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"CSS\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d1cddc1a3c",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"@import Inlining and Rebasing\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "adcd750837",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"PostCSS\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "73ef7958fa",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"CSS Modules\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ded89ccba8",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"CSS Pre-processors\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4a964a31c2",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Disabling CSS injection into the page\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "9b9cdfc4d7",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Lightning CSS\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "3d174945d0",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Static Assets\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "2328408f26",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"JSON\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4f88c9cf8b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Glob Import\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b1680ad23b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Multiple Patterns\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "9609502aed",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Negative Patterns\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "27cd0e53bf",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Glob Import Caveats\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "cda9b04f9c",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Dynamic Import\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d2d2def160",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"WebAssembly\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "7628569cff",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"ESM Integration\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e3c2175833",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Manual Initialization\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "ffbd9c1b4d",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Accessing the WebAssembly Module\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "8b93e0aec2",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Web Workers\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "abc4997134",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Import with Constructors\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "c4a71b3146",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Import with Query Suffixes\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a4ae7fbfcd",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Content Security Policy (CSP)\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4c183c0aa2",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"'nonce-{RANDOM}'\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b22fc063e8",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"data:\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "29c39e0737",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"License\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "3412804558",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Build Optimizations\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "436c00d172",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"CSS Code Splitting\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "1f69e94ec2",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Preload Directives Generation\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "7f0dedaeb1",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Async Chunk Loading Optimization\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "0c48b6558d",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Chunk Import Map Optimization\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4280627631",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Permalink to “Features”\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "b38fecfaf3",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Permalink to “npm Dependency Resolving and Pre-Bundling”\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e8b0361f4c",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Pre-bundle\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "d74691f633",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"here\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4f2a6e316c",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Previous page Why Vite\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "a549d5f995",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Next page CLI\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "4a88fc353e",
+					"dimension": "behaviour",
+					"check": "not exercised: switch \"Switch to dark theme\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "7dccb1ae63",
+					"dimension": "behaviour",
+					"check": "not exercised: summary \"Using triple-slash directive\"",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "31dfe8c053",
+					"dimension": "behaviour",
+					"check": "not exercised: link (after click button \"Copy code\" #2)",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
+				{
+					"id": "e77f4fa6e2",
+					"dimension": "behaviour",
+					"check": "not exercised: button (after click button \"Copy code\" #19)",
+					"lastSeen": "2026-12-04T04:16:31.940Z"
+				},
 				{
 					"id": "65da154107",
 					"dimension": "behaviour",
@@ -1311,624 +1997,6 @@
 					"lastSeen": "2026-12-03T02:13:53.056Z"
 				},
 				{
-					"id": "d237fcec7a",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Close banner\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "2b30bff607",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Resources\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "488605d0b1",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"v8.3.4\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "1410fd896c",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Search\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4a0d860329",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Change language\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "3a682560df",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Introduction\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "598ab625d8",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Guide\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "c3ebf294a9",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"APIs\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ea7501761e",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Environment API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "2931817d7d",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #41",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ed7f3d0369",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #42",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4b45f7bfc3",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #43",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b67bf88a97",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #44",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "cf2b516889",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #45",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "3fdf34c530",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #46",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "22d71e2926",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #47",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a5323c8c28",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #48",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "f4e924f48b",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #49",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "495ec0a580",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #50",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "12e0969ba1",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #51",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "0ff2e8c54c",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #52",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "9b6bec73de",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #53",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "afe5c2771a",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #54",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4754a787ec",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #55",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "c4d895d23a",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"Copy code\" #56",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "6185426c57",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Skip to content\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "6f8bcf01ec",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Vite\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b329cdfc43",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Guide\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "cb356a4195",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Config\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "37e0f024ef",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Plugins\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "83111eeded",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Getting Started\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a2731e707f",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Philosophy\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "2305e4f67e",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Why Vite\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b93cd56f5e",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Features\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "aae84a94dc",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"CLI\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b039f11824",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Using Plugins\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "3457586614",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Dependency Pre-Bundling\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "6f152bb1bd",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Static Asset Handling\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "0b42da5a17",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Building for Production\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "6f6c17358d",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Deploying a Static Site\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e468009aec",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Env Variables and Modes\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "74dfd16f10",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Server-Side Rendering (SSR)\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "197aa34eee",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Backend Integration\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "acf5029afd",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Troubleshooting\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a68037f528",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Performance\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "92c069d8e2",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Migration from v7\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "df41d7fdf3",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Breaking Changes\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "bcb42c3aba",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Plugin API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "098d05e078",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"HMR API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "41d2221699",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"JavaScript API\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "f8bf13cad7",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Config Reference\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "5a2f7f682b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Introduction\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "92797f8048",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Environment Instances\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "fca0f36d71",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Plugins\" #2",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "66ccffc07b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Frameworks\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "c41ec0c3c8",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Runtimes\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b43e455f1f",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"npm Dependency Resolving and Pre-Bundling\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "8b140f9e27",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Hot Module Replacement\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "160259b46a",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"TypeScript\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "6476e64616",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Transpile Only\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "88017ffeb0",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"TypeScript Compiler Options\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ac88c47696",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Client Types\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "bb0f557624",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"HTML\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "cc7182b618",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Frameworks\" #2",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "c5e64c8d9f",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"JSX\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "5102ba7bf3",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"CSS\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "d1cddc1a3c",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"@import Inlining and Rebasing\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "adcd750837",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"PostCSS\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "73ef7958fa",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"CSS Modules\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ded89ccba8",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"CSS Pre-processors\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4a964a31c2",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Disabling CSS injection into the page\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "9b9cdfc4d7",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Lightning CSS\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "3d174945d0",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Static Assets\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "2328408f26",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"JSON\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4f88c9cf8b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Glob Import\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b1680ad23b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Multiple Patterns\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "9609502aed",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Negative Patterns\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "27cd0e53bf",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Glob Import Caveats\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "cda9b04f9c",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Dynamic Import\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "d2d2def160",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"WebAssembly\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "7628569cff",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"ESM Integration\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e3c2175833",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Manual Initialization\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "ffbd9c1b4d",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Accessing the WebAssembly Module\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "8b93e0aec2",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Web Workers\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "abc4997134",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Import with Constructors\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "c4a71b3146",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Import with Query Suffixes\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a4ae7fbfcd",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Content Security Policy (CSP)\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4c183c0aa2",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"'nonce-{RANDOM}'\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b22fc063e8",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"data:\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "29c39e0737",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"License\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "3412804558",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Build Optimizations\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "436c00d172",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"CSS Code Splitting\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "1f69e94ec2",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Preload Directives Generation\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "7f0dedaeb1",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Async Chunk Loading Optimization\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "0c48b6558d",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Chunk Import Map Optimization\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4280627631",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Permalink to “Features”\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "b38fecfaf3",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Permalink to “npm Dependency Resolving and Pre-Bundling”\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "e8b0361f4c",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Pre-bundle\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "d74691f633",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"here\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4f2a6e316c",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Previous page Why Vite\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "a549d5f995",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Next page CLI\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "4a88fc353e",
-					"dimension": "behaviour",
-					"check": "not exercised: switch \"Switch to dark theme\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
-					"id": "7dccb1ae63",
-					"dimension": "behaviour",
-					"check": "not exercised: summary \"Using triple-slash directive\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
-				},
-				{
 					"id": "ddb693b919",
 					"dimension": "behaviour",
 					"check": "not exercised: button (after click button \"Copy code\" #3)",
@@ -1947,18 +2015,6 @@
 					"lastSeen": "2026-11-30T13:38:34.018Z"
 				},
 				{
-					"id": "6b175b4c12",
-					"dimension": "behaviour",
-					"check": "click button \"Copy code\" #3",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "d30076d217",
-					"dimension": "behaviour",
-					"check": "click button \"Copy code\" #5",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
 					"id": "739fb467ca",
 					"dimension": "behaviour",
 					"check": "click button \"Copy code\" #6",
@@ -1974,18 +2030,6 @@
 					"id": "9707369121",
 					"dimension": "behaviour",
 					"check": "click button \"Copy code\" #12",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "8488c8e320",
-					"dimension": "behaviour",
-					"check": "click button \"Copy code\" #14",
-					"lastSeen": "2026-11-30T13:38:34.018Z"
-				},
-				{
-					"id": "e87dc1a93e",
-					"dimension": "behaviour",
-					"check": "click button \"Copy code\" #16",
 					"lastSeen": "2026-11-30T13:38:34.018Z"
 				},
 				{
@@ -2060,19 +2104,6 @@
 					"dimension": "behaviour",
 					"check": "click button \"Copy code\" #13",
 					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
-					"id": "31dfe8c053",
-					"dimension": "behaviour",
-					"check": "not exercised: link (after click button \"Copy code\" #2)",
-					"lastSeen": "2026-11-27T12:17:13.313Z"
-				},
-				{
-					"id": "053314a5f2",
-					"dimension": "responsiveness",
-					"check": "first interaction with button \"Copy code\" #7 (4x CPU, mobile)",
-					"viewport": "mobile",
-					"lastSeen": "2026-11-26T12:30:59.742Z"
 				}
 			],
 			"weight": {
@@ -2088,7 +2119,7 @@
 					"id": "4901f7e36d",
 					"dimension": "a11y",
 					"check": "press Enter on link \"Config\"",
-					"lastSeen": "2026-12-03T02:13:53.056Z"
+					"lastSeen": "2026-12-04T04:16:31.940Z"
 				},
 				{
 					"id": "5ec98aa6b3",
