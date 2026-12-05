@@ -2,17 +2,17 @@
 	"suite": "next-dashboard",
 	"lane": "full",
 	"markless": {
-		"sha": "58ca54907f955b2e8b4a613acde21c3a13254798",
-		"version": "0.15.0",
+		"sha": "b631ec70d5bd3242f3f7e70282f7ab8dd8d05b57",
+		"version": "0.16.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-04T04:37:50.030Z",
+	"recordedAt": "2026-12-05T11:57:26.236Z",
 	"steps": {
-		"install": "pass",
-		"build": "fail",
+		"install": "fail",
+		"build": "skipped",
 		"test": "skipped",
 		"serve": "skipped",
 		"check": "skipped"

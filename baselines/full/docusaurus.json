@@ -2,20 +2,20 @@
 	"suite": "docusaurus",
 	"lane": "full",
 	"markless": {
-		"sha": "16a34c267ee080567685b2d2e98145235d054ac7",
-		"version": "0.14.0",
+		"sha": "b631ec70d5bd3242f3f7e70282f7ab8dd8d05b57",
+		"version": "0.16.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "7a5706a605309c10003f0435befdc7412d1204c3"
 	},
-	"recordedAt": "2026-11-18T11:44:19.389Z",
+	"recordedAt": "2026-12-05T11:57:36.406Z",
 	"steps": {
-		"install": "pass",
-		"build": "pass",
+		"install": "fail",
+		"build": "skipped",
 		"test": "skipped",
-		"serve": "pass",
-		"check": "fail"
+		"serve": "skipped",
+		"check": "skipped"
 	},
 	"routes": {},
 	"misses": [
