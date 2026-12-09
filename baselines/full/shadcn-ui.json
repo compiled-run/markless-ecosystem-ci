@@ -2,14 +2,14 @@
 	"suite": "shadcn-ui",
 	"lane": "full",
 	"markless": {
-		"sha": "da187813c55ad8e261c94116fe5efd0621a3de4e",
+		"sha": "8e364f8f391426a760c82105aa15ef82e2e78aab",
 		"version": "0.16.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "12207a0e3ac135cf58d37a8e838904ef7c14abf7"
 	},
-	"recordedAt": "2026-12-08T14:36:11.672Z",
+	"recordedAt": "2026-12-09T17:32:36.869Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",

@@ -2,14 +2,14 @@
 	"suite": "alpinejs-dev",
 	"lane": "sample",
 	"markless": {
-		"sha": "da187813c55ad8e261c94116fe5efd0621a3de4e",
+		"sha": "8e364f8f391426a760c82105aa15ef82e2e78aab",
 		"version": "0.16.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-08T14:41:27.700Z",
+	"recordedAt": "2026-12-09T17:04:17.415Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",
