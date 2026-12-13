@@ -2,14 +2,14 @@
 	"suite": "docusaurus",
 	"lane": "sample",
 	"markless": {
-		"sha": "ff4fa9adc17b770dafde09550ea494b03504077c",
+		"sha": "c7e13a1d4c5c3855a8446e8f9ced920ae84d7cbd",
 		"version": "0.17.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "7a5706a605309c10003f0435befdc7412d1204c3"
 	},
-	"recordedAt": "2026-12-12T18:10:07.927Z",
+	"recordedAt": "2026-12-13T17:38:23.190Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",

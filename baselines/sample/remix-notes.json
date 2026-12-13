@@ -2,14 +2,14 @@
 	"suite": "remix-notes",
 	"lane": "sample",
 	"markless": {
-		"sha": "ff4fa9adc17b770dafde09550ea494b03504077c",
+		"sha": "c7e13a1d4c5c3855a8446e8f9ced920ae84d7cbd",
 		"version": "0.17.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-12T18:14:10.083Z",
+	"recordedAt": "2026-12-13T17:38:20.534Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",
