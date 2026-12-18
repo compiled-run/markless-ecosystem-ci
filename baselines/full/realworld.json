@@ -2,14 +2,14 @@
 	"suite": "realworld",
 	"lane": "full",
 	"markless": {
-		"sha": "9493c7c7aa4e2c429b024ed48143296d518efa93",
-		"version": "0.18.0",
+		"sha": "8cc219eab32ca15e6add4bda4f21a9f2daa00220",
+		"version": "0.19.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "82eb9a02c1a06413e0bc29974a1a7c5580924a71"
 	},
-	"recordedAt": "2026-12-17T09:47:34.663Z",
+	"recordedAt": "2026-12-18T09:36:31.558Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",
