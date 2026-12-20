@@ -2,14 +2,14 @@
 	"suite": "ag-grid",
 	"lane": "sample",
 	"markless": {
-		"sha": "e4df199274df10881024725f1ae74fd42485216c",
-		"version": "0.22.0",
+		"sha": "244c1d04763e719fdfd4cb698e8064705513cca5",
+		"version": "0.24.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-19T09:12:24.213Z",
+	"recordedAt": "2026-12-20T09:22:09.704Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",
