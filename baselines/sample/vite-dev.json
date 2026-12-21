@@ -2,14 +2,14 @@
 	"suite": "vite-dev",
 	"lane": "sample",
 	"markless": {
-		"sha": "244c1d04763e719fdfd4cb698e8064705513cca5",
-		"version": "0.24.0",
+		"sha": "6afd4174d242faf8e92ad826a70b4ea483bfd1cd",
+		"version": "0.25.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "b55adac69098299b8b638de1b79d50454f8c5b68"
 	},
-	"recordedAt": "2026-12-20T09:21:45.302Z",
+	"recordedAt": "2026-12-21T10:32:36.892Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",
