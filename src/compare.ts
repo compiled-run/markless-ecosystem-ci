@@ -3,6 +3,7 @@
 import { existsSync } from 'node:fs';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { shard } from './suites.ts';
 import type { FailureRecord, Lane, RouteRecord, Suite, SuiteResult } from './types.ts';
 
 /** JavaScript at load may grow by this much before it is a regression: a rebuild of the same code moves a few bytes. */
@@ -181,7 +182,8 @@ function heavier(now: number, before: number): boolean {
 	return now > before + Math.max(WEIGHT_SLACK.bytes, before * WEIGHT_SLACK.ratio);
 }
 
-export function compareSuite(suite: Suite, result: SuiteResult | undefined, baseline: Baseline | undefined): Omit<SuiteComparison, 'quarantined'> {
+/** `part`: the result holds only this share of the lane's routes (one CI job's), so the others are not missing. */
+export function compareSuite(suite: Suite, result: SuiteResult | undefined, baseline: Baseline | undefined, part?: string): Omit<SuiteComparison, 'quarantined'> {
 	const regressions: Regression[] = [];
 	const timing: Regression[] = [];
 	const fixed: string[] = [];
@@ -225,7 +227,7 @@ export function compareSuite(suite: Suite, result: SuiteResult | undefined, base
 		for (const route of Object.keys(baseline.routes)) {
 			if (!(route in result.routes) && result.steps.check === 'pass' && Object.keys(result.routes).length) {
 				// A route of the lane the checker did not report at all.
-				if (Object.keys(baseline.routes).length && routeExpected(suite, result, route)) regressions.push({ kind: 'route', route, detail: 'the checker reported nothing for this route' });
+				if (Object.keys(baseline.routes).length && routeExpected(suite, result, route, part)) regressions.push({ kind: 'route', route, detail: 'the checker reported nothing for this route' });
 			}
 		}
 		const knownMisses = new Set(baseline.misses.map(missEndpoint));
@@ -244,13 +246,16 @@ function describe(failure: FailureRecord): string {
 	return `${failure.dimension}${failure.viewport ? ` (${failure.viewport})` : ''}: ${failure.check}${failure.expected !== undefined ? `; expected ${failure.expected}, got ${failure.actual}` : ''}`;
 }
 
-function routeExpected(suite: Suite, result: SuiteResult, route: string): boolean {
-	const lane = result.lane === 'sample' ? suite.routes.sample.map((r) => r.route) : suite.routes.full;
+function routeExpected(suite: Suite, result: SuiteResult, route: string, part?: string): boolean {
+	const lane = shard(result.lane === 'sample' ? suite.routes.sample.map((r) => r.route) : suite.routes.full, part);
 	return lane.includes(route) && result.lane === 'sample';
 }
 
-/** Holds quarantined checks' regressions out of the count; an expired quarantine entry is itself a regression. */
-export function applyQuarantine(comparison: Omit<SuiteComparison, 'quarantined'>, now = new Date()): SuiteComparison {
+/**
+ * Holds quarantined checks' regressions out of the count; an expired quarantine entry is itself a regression, of the
+ * suite and not of one job's routes, so a job that compares only its own part leaves it to the report.
+ */
+export function applyQuarantine(comparison: Omit<SuiteComparison, 'quarantined'>, now = new Date(), partOnly = false): SuiteComparison {
 	const entries = comparison.suite.quarantine ?? [];
 	const today = now.toISOString().slice(0, 10);
 	const expired = entries.filter((q) => today > q.until);
@@ -265,12 +270,12 @@ export function applyQuarantine(comparison: Omit<SuiteComparison, 'quarantined'>
 		});
 	return {
 		...comparison,
-		regressions: [...comparison.regressions.filter((r) => !held(r)), ...expired.map((q) => ({ kind: 'step' as const, route: q.route, detail: `the quarantine of ${q.dimension} "${q.check}" (owner ${q.owner}) expired on ${q.until}: fix the nondeterminism or remove the entry` }))],
+		regressions: [...comparison.regressions.filter((r) => !held(r)), ...(partOnly ? [] : expired).map((q) => ({ kind: 'step' as const, route: q.route, detail: `the quarantine of ${q.dimension} "${q.check}" (owner ${q.owner}) expired on ${q.until}: fix the nondeterminism or remove the entry` }))],
 		quarantined: comparison.regressions.filter(held),
 	};
 }
 
-export function compareAll(suites: readonly Suite[], results: readonly SuiteResult[], baseline: Map<string, Baseline>, now = new Date()): Comparison {
-	const compared = suites.map((suite) => applyQuarantine(compareSuite(suite, results.find((r) => r.suite === suite.name), baseline.get(suite.name)), now));
+export function compareAll(suites: readonly Suite[], results: readonly SuiteResult[], baseline: Map<string, Baseline>, now = new Date(), part?: string): Comparison {
+	const compared = suites.map((suite) => applyQuarantine(compareSuite(suite, results.find((r) => r.suite === suite.name), baseline.get(suite.name), part), now, part !== undefined));
 	return { suites: compared, regressed: compared.some((c) => c.regressions.length > 0) };
 }

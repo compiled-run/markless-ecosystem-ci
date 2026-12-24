@@ -58,6 +58,10 @@ failures one by one, not only pass or fail.
    every run. A weight row is held by dimension `weight` and a check of `JavaScript executed` or `JavaScript downloaded`,
    so the other stays counted. `scripts/stability.ts` compares two replays the way `compare` does, and the record workflow runs it.
 
+Each CI job also compares its own routes (`compare <suite> --shard i/n`) and is red when one of them regressed or a
+step broke, so the suite is visible in the list of jobs. An expired quarantine entry belongs to no job; only the report
+is red for it.
+
 ## Lanes
 
 - **sample** (per pull request, release gate): a few routes per site, picked to cover the shapes that break:

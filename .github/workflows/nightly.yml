@@ -140,6 +140,11 @@ jobs:
             workspace/runs
           if-no-files-found: warn
           retention-days: 14
+      - name: Fail this job on a regression in its own routes
+        env:
+          SUITE: ${{ matrix.suite }}
+          SHARD: ${{ matrix.shard }}
+        run: node ecosystem-ci.ts compare "$SUITE" --results results --lane sample --shard "$SHARD"
 
   full:
     needs: [plan, build]
@@ -181,6 +186,11 @@ jobs:
             workspace/runs
           if-no-files-found: warn
           retention-days: 14
+      - name: Fail this job on a regression in its own routes
+        env:
+          SUITE: ${{ matrix.suite }}
+          SHARD: ${{ matrix.shard }}
+        run: node ecosystem-ci.ts compare "$SUITE" --results results --lane full --shard "$SHARD"
 
   report:
     needs: [plan, build, sample, full]

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
-import { applyQuarantine, compareSuite, rememberBaseline, type Baseline } from '../src/compare.ts';
+import { applyQuarantine, compareAll, compareSuite, rememberBaseline, type Baseline } from '../src/compare.ts';
 import type { RouteRecord, Suite, SuiteResult } from '../src/types.ts';
 import docusaurus from '../suites/docusaurus.ts';
 import htmx from '../suites/htmx-org.ts';
@@ -201,5 +201,29 @@ describe('the journey-choice quarantine (compiled-run/markless-migrate#108)', ()
 			{ kind: 'weight' as const, route: '/blog/releases/3.10', detail: 'JavaScript downloaded at load 186167 bytes, main 177437' },
 		], timing: [], fixed: [], knownReds: [] } as never, new Date('2026-10-31T00:00:00Z'));
 		assert.deepEqual(weight.regressions.map((r) => r.detail), ['JavaScript downloaded at load 186167 bytes, main 177437']);
+	});
+});
+
+describe("one CI job's own routes", () => {
+	const before = new Map([['site', baseline({ '/': route(true, []), '/b': route(true, []) })]]);
+	const late = new Date('2026-12-24T00:00:00Z');
+
+	test("the other jobs' routes are not missing, and a regression in its own is", () => {
+		assert.equal(compareAll([suite], [result({ '/': route(true, []) })], before, late, '1/2').regressed, false);
+		assert.equal(compareAll([suite], [result({ '/': route(false, ['http:x']) })], before, late, '1/2').regressed, true);
+		assert.equal(compareAll([suite], [result({ '/': route(true, []) })], before, late).regressed, true);
+	});
+
+	test('a route of its own the checker said nothing about is still missing', () => {
+		assert.equal(compareAll([suite], [result({ '/b': route(true, []) })], before, late, '1/2').regressed, true);
+	});
+
+	test('a build that broke, or no result at all, fails the job; an expired quarantine is left to the report', () => {
+		const broken = result({}, { steps: { install: 'pass', build: 'fail', test: 'skipped', serve: 'skipped', check: 'skipped' } });
+		assert.equal(compareAll([suite], [broken], before, late, '1/2').regressed, true);
+		assert.equal(compareAll([suite], [], before, late, '1/2').regressed, true);
+		const expired: Suite = { ...suite, quarantine: [{ route: '/', dimension: 'css', check: 'x', reason: 'varied', owner: 'the port', until: '2026-11-01' }] };
+		assert.equal(compareAll([expired], [result({ '/': route(true, []) })], before, late, '1/2').regressed, false);
+		assert.equal(compareAll([expired], [result({ '/': route(true, []), '/b': route(true, []) })], before, late).regressed, true);
 	});
 });
