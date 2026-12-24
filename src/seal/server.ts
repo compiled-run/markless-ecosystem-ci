@@ -34,7 +34,8 @@ export interface SealStats {
 	recorded: number;
 	loose: number;
 	passed: number;
-	misses: { key: string; at: string }[];
+	/** `foreign`: asked for by another site's page the browser had gone to (github.com's own scripts), not by the site under test. */
+	misses: { key: string; at: string; foreign?: true }[];
 	refused: { key: string; at: string }[];
 }
 
@@ -158,6 +159,8 @@ export interface SealOptions {
 	/** Where the run's certificate authority is written; its ca.pem goes in NODE_EXTRA_CA_CERTS. */
 	readonly certs: string;
 	readonly port?: number;
+	/** The old site. A page of any other origin the browser goes to is another site's (see SealStats.misses); the site under test is on loopback and never gets that far. */
+	readonly site?: string;
 	/** Local origins recorded and replayed like the network (an old site served on this machine to record it), not passed through. */
 	readonly local?: readonly string[];
 	/** Hosts never recorded or replayed (an analytics beacon): answered 204. */
@@ -183,6 +186,24 @@ export async function startSeal(options: SealOptions): Promise<Seal> {
 	const local = new Set((options.local ?? []).map((origin) => new URL(origin).host));
 	const plainLocal = new Set((options.local ?? []).map((origin) => new URL(origin)).filter((url) => url.protocol === 'http:').map((url) => url.host));
 	const passes = (hostname: string, host: string) => LOOPBACK.test(hostname) && !local.has(host);
+	const site = options.site ? new URL(options.site).origin : undefined;
+	// Other sites' pages, by origin (all a cross-origin Referer carries), and what those pages asked for, by URL (what a same-origin one carries).
+	const foreignPages = new Set<string>();
+	const foreignFiles = new Set<string>();
+	/** Whether another site's page asked for this. A frame or a stylesheet the site under test loads is still its own request. */
+	const askedByForeignPage = (target: URL, headers: IncomingMessage['headers']): boolean => {
+		if (!site || target.origin === site) return false;
+		if (headers['sec-fetch-dest'] === 'document') {
+			foreignPages.add(target.origin);
+			return false;
+		}
+		const referer = headers.referer;
+		if (!referer || !URL.canParse(referer)) return false;
+		const from = new URL(referer);
+		if (!foreignPages.has(from.origin) && !foreignFiles.has(from.href)) return false;
+		foreignFiles.add(target.href);
+		return true;
+	};
 	const loose = new Map<string, string>();
 	const remember = (key: string) => {
 		for (const near of looserKeys(key)) if (!loose.has(near)) loose.set(near, key);
@@ -248,6 +269,7 @@ export async function startSeal(options: SealOptions): Promise<Seal> {
 			res.writeHead(204, { 'x-seal': 'browser' }).end();
 			return;
 		}
+		const foreign = askedByForeignPage(target, req.headers);
 		let entry = archive.entries[key];
 		let data: Buffer | undefined;
 		if (!entry && options.mode === 'record') {
@@ -273,8 +295,8 @@ export async function startSeal(options: SealOptions): Promise<Seal> {
 			}
 		}
 		if (!entry) {
-			stats.misses.push({ key, at: new Date().toISOString() });
-			log(`miss ${key}`);
+			stats.misses.push({ key, at: new Date().toISOString(), ...(foreign ? { foreign } : {}) });
+			log(`${foreign ? "another site's page missed" : 'miss'} ${key}`);
 			res.writeHead(504, { 'content-type': 'text/plain', 'x-seal': 'miss' }).end(`seal: ${key} is not in the capture`);
 			return;
 		}
