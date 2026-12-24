@@ -4,8 +4,8 @@ import full from './routes/shadcn-admin.json' with { type: 'json' };
 export default {
 	name: 'shadcn-admin',
 	app: 'examples/shadcn-admin-markless',
-	// The pin plus markless-migrate #768: its element() handles that may be missing say | undefined (Markless #1203).
-	migrateRef: '82eb9a02c1a06413e0bc29974a1a7c5580924a71',
+	// The pin plus the port on Markless 0.26.0 (shared() scopes app and subtree, @markless/ui 0.26.0).
+	migrateRef: 'c1c6105d0073b94547d019a06252c52c8562e1ba',
 	old: 'https://mm-shadcn-admin-old.vercel.app',
 	owner: 'markless-migrate shadcn-admin port (thejackshelton)',
 	install: ['--legacy-peer-deps'],
