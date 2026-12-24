@@ -11,28 +11,12 @@ export default {
 	install: ['--legacy-peer-deps'],
 	quarantine: [
 		{
-			route: "/users",
-			dimension: "a11y",
-			check: "motion under prefers-reduced-motion",
-			reason: "the transitions still running under prefers-reduced-motion differed between two main runs on 2026-10-24 (40102414697 clean, 40103772413 padding-left and padding-right): it depends on which interaction the checker ran before sampling; out when markless-migrate picks interactions deterministically (compiled-run/markless-migrate#108)",
-			owner: "markless-migrate checker (thejackshelton)",
-			until: "2026-11-07",
-		},
-		{
 			route: "/",
 			dimension: "visual",
 			check: "screenshot in viewport width 1024px",
-			reason: "red in one of four sample runs of builds with the same / (nightly runs 39658669659 and 39662326118 clean, 39662760853 367 pixels apart at the forced 1024 px width; the page draws its charts at load)",
+			reason: "red in one of four sample runs of builds with the same / (nightly runs 39658669659 and 39662326118 clean, 39662760853 367 pixels apart at the forced 1024 px width; the page draws its charts at load). Reviewed 2026-12-24: needed in 2 of 13 comparisons of a night with the night before, last on 2026-10-27; the suite has not built since; not fixed because a newer checker would make this suite's stored nights incomparable, a change of its own",
 			owner: "markless-migrate checker (thejackshelton)",
-			until: "2026-11-04",
-		},
-		{
-			route: "/settings/appearance",
-			dimension: "a11y",
-			check: "motion under prefers-reduced-motion",
-			reason: "in one of two replays of one build (record run 39639553380), a margin-bottom transition was still running under reduced motion",
-			owner: "markless-migrate checker (thejackshelton)",
-			until: "2026-11-04",
+			until: "2027-01-07",
 		},
 	],
 	routes: {

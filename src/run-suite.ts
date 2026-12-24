@@ -160,7 +160,7 @@ export async function runSuite(options: RunSuiteOptions): Promise<SuiteResult> {
 	const sealLog: string[] = [];
 	// An old site served on this machine is recorded and replayed through the seal like any other host.
 	const local = LOCAL.test(new URL(suite.old).hostname) ? [suite.old] : [];
-	const seal = await startSeal({ mode: options.seal, archive: capture, certs: join(options.workspace, 'certs'), local, log: (line) => sealLog.push(line) });
+	const seal = await startSeal({ mode: options.seal, archive: capture, certs: join(options.workspace, 'certs'), local, site: suite.old, log: (line) => sealLog.push(line) });
 	const env = { ...suite.env, CI: 'true', NO_COLOR: '1' };
 	const sealed = { ...env, ...sealEnv(seal, local) };
 	let oldServer: ReturnType<typeof background> | undefined;
@@ -288,7 +288,7 @@ export async function runSuite(options: RunSuiteOptions): Promise<SuiteResult> {
 		...(error ? { error: error.slice(0, 4000) } : {}),
 		timings,
 		routes,
-		seal: { served: seal.stats.served, loose: seal.stats.loose, misses: [...new Set(seal.stats.misses.map((m) => m.key))].sort() },
+		seal: { served: seal.stats.served, loose: seal.stats.loose, misses: [...new Set(seal.stats.misses.filter((m) => !m.foreign).map((m) => m.key))].sort() },
 	};
 	await writeFile(join(runDir, 'result.json'), `${JSON.stringify(result, null, '\t')}\n`);
 	return result;

@@ -5,7 +5,7 @@ import { renderMarkdown } from '../src/report.ts';
 import type { RouteRecord, Suite, SuiteResult } from '../src/types.ts';
 import docusaurus from '../suites/docusaurus.ts';
 import htmx from '../suites/htmx-org.ts';
-import shadcnAdmin from '../suites/shadcn-admin.ts';
+import viteDev from '../suites/vite-dev.ts';
 
 const suite: Suite = { name: 'site', app: 'examples/site', old: 'https://old.example', owner: 'the port', routes: { sample: [{ route: '/', covers: ['menu'] }, { route: '/b', covers: ['dialog'] }], full: ['/', '/b'] } };
 
@@ -169,39 +169,39 @@ describe('checker timeouts', () => {
 	});
 });
 
-describe('the journey-choice quarantine (compiled-run/markless-migrate#108)', () => {
-	const hold = (target: Suite, regressions: { route: string; detail: string }[]) =>
-		applyQuarantine({ suite: target, regressions: regressions.map((r) => ({ kind: 'failure' as const, ...r })), timing: [], fixed: [], knownReds: [] } as never, new Date('2026-10-25T00:00:00Z'));
-	test('holds the rows that track which interactions the checker chose, and nothing beside them', () => {
+describe("the suites' own quarantines", () => {
+	const hold = (target: Suite, regressions: { kind?: 'failure' | 'weight'; route: string; detail: string }[]) =>
+		applyQuarantine({ suite: target, regressions: regressions.map((r) => ({ kind: 'failure' as const, ...r })), timing: [], fixed: [], knownReds: [] } as never, new Date('2026-12-25T00:00:00Z'));
+
+	test('hold the rows measured to vary, and nothing beside them', () => {
 		const docs = hold(docusaurus, [
-			{ route: '/docs', detail: 'behaviour: click tab "Yarn" (step 4 of 5: reload after use 3); expected old console errors: registerSW failed TypeError: Cannot read properties of undefined' },
-			{ route: '/', detail: 'a11y: press Enter on link "Skip to main content"; expected console errors: (none), got console errors: Failed to fetch dynamically imported module: /vendor/docsearch-4.7.0.js' },
-			{ route: '/', detail: 'a11y: press Enter on link "Skip to main content"; expected console errors: (none), got console errors: Missing markless/state payload script.' },
+			{ route: '/blog', detail: 'a11y: menu button keys on button "English": open with Enter (step 6: press Space); expected button "English" changes, got nothing changed' },
+			{ kind: 'weight', route: '/blog/releases/3.10', detail: 'JavaScript executed at load 106167 bytes, main 97437' },
+			{ kind: 'weight', route: '/blog/releases/3.10', detail: 'JavaScript downloaded at load 186167 bytes, main 177437' },
+			{ route: '/showcase', detail: 'rendered (desktop): accessibility tree; expected       - heading "Showcase" [level=1], got (absent)' },
 		]);
 		assert.equal(docs.quarantined.length, 2);
-		assert.deepEqual(docs.regressions.map((r) => r.detail), ['a11y: press Enter on link "Skip to main content"; expected console errors: (none), got console errors: Missing markless/state payload script.']);
+		assert.deepEqual(docs.regressions.map((r) => r.detail.split(' ')[1]), ['downloaded', '(desktop):']);
 		const links = hold(htmx, [
 			{ route: '/docs/', detail: 'a11y: type "Sample text from markless-migrate" into textbox, then press Enter on link "sse" (step 2); expected URL /extensions/sse, got URL /extensions/sse/' },
 			{ route: '/', detail: 'navigation (desktop): in place from /examples/click-to-edit/: layout during the swap; expected every frame shows the page before or the page after' },
 		]);
 		assert.equal(links.quarantined.length, 1);
 		assert.equal(links.regressions.length, 1);
-		const motion = hold(shadcnAdmin, [
-			{ route: '/users', detail: 'a11y (desktop): motion under prefers-reduced-motion: reduce; expected color, left, opacity, width, got running: padding-left, padding-right' },
-			{ route: '/apps', detail: 'a11y (desktop): motion under prefers-reduced-motion: reduce; expected none, got running: width' },
+	});
+
+	test('a new error on the port is never held because the old site logs one of its own on the same row', () => {
+		const row = { route: '/', detail: "behaviour: click button \"Close\" (step 2 of 2: reload after use 1); expected old console errors: registerSW failed TypeError: Cannot read properties of undefined (reading 'waiting'), got new console errors: Unexpected string" };
+		assert.equal(hold(docusaurus, [row]).regressions.length, 1);
+	});
+
+	test("vite.dev's home page is held for its sizes, screenshots and executed code only", () => {
+		const home = hold(viteDev, [
+			{ route: '/', detail: 'css (desktop): computed style in viewport width 1439px; expected width: 640px, got width: 563px' },
+			{ route: '/', detail: 'behaviour: click button "Close banner"; expected disappears, got nothing changed' },
 		]);
-		assert.equal(motion.quarantined.length, 1);
-		assert.equal(motion.regressions.length, 1);
-		const showcase = hold(docusaurus, [
-			{ route: '/showcase', detail: 'rendered (mobile): accessibility tree; expected       - img "Svix", got       - img' },
-			{ route: '/showcase', detail: 'rendered (desktop): accessibility tree; expected       - heading "Showcase" [level=1], got (absent)' },
-		]);
-		assert.deepEqual(showcase.regressions.map((r) => r.detail), ['rendered (desktop): accessibility tree; expected       - heading "Showcase" [level=1], got (absent)']);
-		const weight = applyQuarantine({ suite: docusaurus, regressions: [
-			{ kind: 'weight' as const, route: '/blog/releases/3.10', detail: 'JavaScript executed at load 106167 bytes, main 97437' },
-			{ kind: 'weight' as const, route: '/blog/releases/3.10', detail: 'JavaScript downloaded at load 186167 bytes, main 177437' },
-		], timing: [], fixed: [], knownReds: [] } as never, new Date('2026-10-31T00:00:00Z'));
-		assert.deepEqual(weight.regressions.map((r) => r.detail), ['JavaScript downloaded at load 186167 bytes, main 177437']);
+		assert.equal(home.quarantined.length, 1);
+		assert.equal(home.regressions.length, 1);
 	});
 });
 
