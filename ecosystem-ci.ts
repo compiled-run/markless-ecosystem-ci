@@ -32,6 +32,7 @@ const USAGE = `node ecosystem-ci.ts <command> [options]
   compare [suite...]   compare results against main's baseline; exit 1 on a regression or a suite with no result
       --results <dir> --lane sample|full --markdown <file> --title <text> [--run-url <url>]
       --against <dir>        compare with another run's results instead of the stored baseline
+      --shard <i/n>          only this job's share of the routes; expired quarantines are left to the full report
       --summary <file>       also write the regressions as JSON, for scripts/notify.ts
   baseline             store results as the lane's baseline from main
       --results <dir> --lane sample|full
@@ -155,7 +156,7 @@ async function compare(): Promise<void> {
 	// The suites this run was asked for (the same names as `run`): one that reported nothing is a regression.
 	const expected = await selectSuites(root, rest);
 	const baseline = values.against ? new Map((await readResults(resolve(values.against))).map((r) => [r.suite, toBaseline(r, expected.find((s) => s.name === r.suite)?.owner ?? 'unowned')])) : await loadBaseline(root, lane);
-	const comparison = compareAll(expected, results, baseline);
+	const comparison = compareAll(expected, results, baseline, new Date(), values.shard);
 	const markdown = renderMarkdown(comparison, { title: values.title ?? 'Markless ecosystem CI', lane, ...(values['run-url'] ? { runUrl: values['run-url'] } : {}) });
 	if (values.markdown) await writeFile(values.markdown, markdown);
 	if (values.summary) await writeFile(values.summary, `${JSON.stringify(summarize(comparison), null, '\t')}\n`);

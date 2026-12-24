@@ -205,6 +205,29 @@ describe("the suites' own quarantines", () => {
 	});
 });
 
+describe("one CI job's own routes", () => {
+	const before = new Map([['site', baseline({ '/': route(true, []), '/b': route(true, []) })]]);
+	const late = new Date('2026-12-24T00:00:00Z');
+
+	test("the other jobs' routes are not missing, and a regression in its own is", () => {
+		assert.equal(compareAll([suite], [result({ '/': route(true, []) })], before, late, '1/2').regressed, false);
+		assert.equal(compareAll([suite], [result({ '/': route(false, ['http:x']) })], before, late, '1/2').regressed, true);
+		assert.equal(compareAll([suite], [result({ '/': route(true, []) })], before, late).regressed, true);
+	});
+
+	test('a route of its own the checker said nothing about is still missing', () => {
+		assert.equal(compareAll([suite], [result({ '/b': route(true, []) })], before, late, '1/2').regressed, true);
+	});
+
+	test('a build that broke, or no result at all, fails the job; an expired quarantine is left to the report', () => {
+		const broken = result({}, { steps: { install: 'pass', build: 'fail', test: 'skipped', serve: 'skipped', check: 'skipped' } });
+		assert.equal(compareAll([suite], [broken], before, late, '1/2').regressed, true);
+		assert.equal(compareAll([suite], [], before, late, '1/2').regressed, true);
+		const expired: Suite = { ...suite, quarantine: [{ route: '/', dimension: 'css', check: 'x', reason: 'varied', owner: 'the port', until: '2026-11-01' }] };
+		assert.equal(compareAll([expired], [result({ '/': route(true, []) })], before, late, '1/2').regressed, false);
+		assert.equal(compareAll([expired], [result({ '/': route(true, []), '/b': route(true, []) })], before, late).regressed, true);
+	});
+});
 describe('a night that could not check', () => {
 	const failedSteps: SuiteResult['steps'] = { install: 'fail', build: 'skipped', test: 'skipped', serve: 'skipped', check: 'skipped' };
 	const toBase = (r: SuiteResult): Baseline => ({ ...baseline(r.routes), steps: r.steps, recordedAt: r.startedAt, markless: r.markless });
