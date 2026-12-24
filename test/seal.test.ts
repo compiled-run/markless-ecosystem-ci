@@ -24,9 +24,9 @@ async function store(archive: string, key: string, status: number, headers: Reco
 	await writeFile(file, JSON.stringify(index));
 }
 
-function viaProxy(url: string, method = 'GET', body?: string): Promise<{ status: number; body: string; headers: http.IncomingHttpHeaders }> {
+function viaProxy(url: string, method = 'GET', body?: string, headers: Record<string, string> = {}): Promise<{ status: number; body: string; headers: http.IncomingHttpHeaders }> {
 	return new Promise((done, fail) => {
-		const request = http.request({ host: '127.0.0.1', port: seal.port, method, path: url, headers: { host: new URL(url).host } }, (response) => {
+		const request = http.request({ host: '127.0.0.1', port: seal.port, method, path: url, headers: { host: new URL(url).host, ...headers } }, (response) => {
 			let text = '';
 			response.on('data', (chunk) => (text += chunk));
 			response.on('end', () => done({ status: response.statusCode!, body: text, headers: response.headers }));
@@ -60,7 +60,7 @@ describe('the seal in replay mode', () => {
 		const archive = join(dir, 'archive');
 		await store(archive, requestKey('GET', 'http://old.example/page'), 200, { 'content-type': 'text/html' }, '<p>old page</p>');
 		await store(archive, requestKey('GET', 'https://cdn.example/app.js?v=1'), 200, { 'content-type': 'text/javascript' }, 'console.log(1)');
-		seal = await startSeal({ mode: 'replay', archive, certs: join(dir, 'certs') });
+		seal = await startSeal({ mode: 'replay', archive, certs: join(dir, 'certs'), site: 'http://old.example' });
 	});
 	after(() => seal.close());
 
@@ -98,6 +98,21 @@ describe('the seal in replay mode', () => {
 		const page = await viaProxy('http://clients2.google.com/other');
 		assert.equal(page.status, 504);
 		assert.equal(seal.stats.misses.length, before + 1);
+	});
+
+	test("what another site's own page asks for is told apart from what the site under test asks for", async () => {
+		const foreign = async (url: string, headers: Record<string, string>) => {
+			await viaProxy(url, 'GET', undefined, headers);
+			return seal.stats.misses.at(-1)!.key === `GET ${url}` && seal.stats.misses.at(-1)!.foreign === true;
+		};
+		const site = { referer: 'http://127.0.0.1:4000/' };
+		assert.equal(await foreign('http://code.example/project', { ...site, 'sec-fetch-dest': 'document' }), false, 'the page itself is the link the site followed');
+		assert.equal(await foreign('http://assets.example/app.js', { referer: 'http://code.example/' }), true, "that page's script");
+		assert.equal(await foreign('http://assets.example/part.js', { referer: 'http://assets.example/app.js' }), true, 'what that script imports');
+		assert.equal(await foreign('http://assets.example/other.js', site), false, 'the same host, asked by the site under test');
+		assert.equal(await foreign('http://assets.example/font.woff2', { referer: 'http://fonts.example/site.css' }), false, "a font of the site's own stylesheet");
+		assert.equal(await foreign('http://video.example/player.js', { referer: 'http://video.example/embed' }), false, 'a frame in the site under test');
+		assert.equal(await foreign('http://assets.example/none.js', {}), false, 'no referer');
 	});
 
 	test('a cache buster the page computes at run time still finds its response', async () => {

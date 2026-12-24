@@ -29,20 +29,12 @@ export default {
 	routesPerJob: { full: 3 },
 	quarantine: [
 		{
-			route: '/docs',
-			dimension: 'motion',
-			check: 'click button "How do I pull upstream updates in an Open Code approach?": frame of region',
-			reason: "in one of two replays of one build (record run 39886329077), the region's frame at 50 ms into the old page's accordion-down was 640x67 on the new side; the other replay matched",
-			owner: 'markless-migrate checker (thejackshelton)',
-			until: '2026-11-05',
-		},
-		{
 			route: '/docs/components/radix/dropdown-menu',
 			dimension: 'visual',
 			check: 'screenshot in',
-			reason: 'in one of two replays of one build (record run 39897650391), 7140 pixels of every desktop screenshot from 1024 to 2000 px wide and with prefers-reduced-motion: no-preference differed; the other replay matched (the avatar that shows its LR fallback differs in both)',
+			reason: 'in one of two replays of one build (record run 39897650391), 7140 pixels of every desktop screenshot from 1024 to 2000 px wide and with prefers-reduced-motion: no-preference differed; the other replay matched (the avatar that shows its LR fallback differs in both). Reviewed 2026-12-24: needed in 3 of 78 comparisons of a night with the night before, last on 2026-11-18; not fixed because a newer checker would make this suite\'s stored nights incomparable, a change of its own',
 			owner: 'markless-migrate ui.shadcn.com port (thejackshelton)',
-			until: '2026-11-05',
+			until: '2027-01-07',
 		},
 	],
 	routes: {
