@@ -9,7 +9,7 @@
 	"migrate": {
 		"sha": "12207a0e3ac135cf58d37a8e838904ef7c14abf7"
 	},
-	"recordedAt": "2026-12-23T10:08:09.570Z",
+	"recordedAt": "2026-12-24T10:20:33.900Z",
 	"steps": {
 		"install": "fail",
 		"build": "skipped",
