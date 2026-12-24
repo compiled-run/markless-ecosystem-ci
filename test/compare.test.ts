@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 import { applyQuarantine, compareAll, compareSuite, rememberBaseline, type Baseline } from '../src/compare.ts';
+import { renderMarkdown } from '../src/report.ts';
 import type { RouteRecord, Suite, SuiteResult } from '../src/types.ts';
 import docusaurus from '../suites/docusaurus.ts';
 import htmx from '../suites/htmx-org.ts';
@@ -226,4 +227,52 @@ describe("one CI job's own routes", () => {
 		assert.equal(compareAll([expired], [result({ '/': route(true, []) })], before, late, '1/2').regressed, false);
 		assert.equal(compareAll([expired], [result({ '/': route(true, []), '/b': route(true, []) })], before, late).regressed, true);
 	});
+});
+describe('a night that could not check', () => {
+	const failedSteps: SuiteResult['steps'] = { install: 'fail', build: 'skipped', test: 'skipped', serve: 'skipped', check: 'skipped' };
+	const toBase = (r: SuiteResult): Baseline => ({ ...baseline(r.routes), steps: r.steps, recordedAt: r.startedAt, markless: r.markless });
+
+	test("keeps main's last known routes, so later runs still have something to compare with", () => {
+		const good = baseline({ '/': route(false, ['behaviour:a']), '/b': route(true, []) }, ['GET https://a.example/old']);
+		const kept = rememberBaseline(toBase(result({}, { steps: failedSteps, startedAt: '2026-12-24T00:00:00Z' })), good);
+		assert.deepEqual(kept.routes, good.routes);
+		assert.deepEqual(kept.misses, good.misses);
+		assert.equal(kept.steps.install, 'fail');
+		const later = compareSuite(suite, result({ '/': route(false, ['behaviour:a', 'http:b']), '/b': route(true, []) }), kept);
+		assert.deepEqual(later.regressions.map((r) => r.detail), ['http: http:b']);
+	});
+
+	test('keeps the routes of the one job that failed, beside the new results of the others', () => {
+		const good = baseline({ '/': route(false, ['behaviour:a']), '/b': route(true, []) });
+		const kept = rememberBaseline(toBase(result({ '/': route(true, []) }, { steps: { ...failedSteps, check: 'pass' } })), good);
+		assert.deepEqual(Object.keys(kept.routes).sort(), ['/', '/b']);
+		assert.equal(kept.routes['/']!.ok, true);
+	});
+
+	test('a route that left the suite leaves the baseline after a night that checked everything', () => {
+		const kept = rememberBaseline(toBase(result({ '/': route(true, []) })), baseline({ '/': route(true, []), '/b': route(true, []) }));
+		assert.deepEqual(Object.keys(kept.routes), ['/']);
+	});
+});
+
+describe('the report', () => {
+	const now = new Date('2026-10-22T00:00:00Z');
+	const quarantined: Suite = { ...suite, quarantine: [{ route: '/', dimension: 'behaviour', check: 'behaviour:a', reason: 'varies', owner: 'the port', until: '2026-10-30' }] };
+	const render = (s: Suite, r: SuiteResult, b: Baseline) => renderMarkdown(compareAll([s], [r], new Map([['site', b]]), now), { title: 't', lane: 'sample' });
+
+	test('says a suite was not compared when main has no result for its routes, never "no regression"', () => {
+		const text = render(suite, result({ '/': route(false, ['behaviour:a']), '/b': route(true, []) }), baseline({}));
+		assert.match(text, /\| site \| \*\*not compared\*\* \(main has no result for 2 of 2 routes\)/);
+	});
+
+	test('says a quarantined check failed in this run also when main has the failure, or no result', () => {
+		const red = result({ '/': route(false, ['behaviour:a']) });
+		for (const base of [baseline({ '/': route(false, ['behaviour:a']) }), baseline({})]) assert.match(render(quarantined, red, base), /\| 2026-10-30 \| yes \|/);
+		assert.match(render(quarantined, result({ '/': route(true, []) }), baseline({})), /\| 2026-10-30 \| no \|/);
+		assert.match(render(quarantined, result({}, { steps: failed() }), baseline({})), /\| 2026-10-30 \| not checked \|/);
+	});
+
+	function failed(): SuiteResult['steps'] {
+		return { install: 'pass', build: 'fail', test: 'skipped', serve: 'skipped', check: 'skipped' };
+	}
 });

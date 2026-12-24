@@ -4,7 +4,7 @@ import { existsSync } from 'node:fs';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { shard } from './suites.ts';
-import type { FailureRecord, Lane, RouteRecord, Suite, SuiteResult } from './types.ts';
+import type { FailureRecord, Lane, Quarantine, RouteRecord, Suite, SuiteResult } from './types.ts';
 
 /** JavaScript at load may grow by this much before it is a regression: a rebuild of the same code moves a few bytes. */
 export const WEIGHT_SLACK = { bytes: 2048, ratio: 0.05 };
@@ -92,11 +92,14 @@ export function toBaseline(result: SuiteResult, owner: string): Baseline {
  */
 export const BASELINE_MEMORY_DAYS = 7;
 
-/** Main's latest result, plus every failure an earlier main run showed within BASELINE_MEMORY_DAYS of it. */
+/** Main's latest result, plus every failure an earlier main run showed within BASELINE_MEMORY_DAYS of it, and the last results of routes a failed night did not check. */
 export function rememberBaseline(latest: Baseline, previous: Baseline | undefined): Baseline {
+	// A night that did not get to check its routes says nothing about them: main's last known results stay.
+	const unchecked = previous && Object.values(latest.steps).includes('fail') ? Object.fromEntries(Object.entries(previous.routes).filter(([route]) => !(route in latest.routes))) : {};
+	if (previous && !Object.keys(latest.routes).length) return { ...previous, steps: latest.steps };
 	if (!previous) return { ...latest, routes: Object.fromEntries(Object.entries(latest.routes).map(([route, r]) => [route, { ...r, failures: r.failures.map((f) => ({ ...f, lastSeen: latest.recordedAt })) }])) };
 	const cutoff = Date.parse(latest.recordedAt) - BASELINE_MEMORY_DAYS * 86_400_000;
-	const routes: Record<string, BaselineRoute> = {};
+	const routes: Record<string, BaselineRoute> = { ...unchecked };
 	for (const [route, now] of Object.entries(latest.routes)) {
 		const seen = new Set(now.failures.map(failureKey));
 		const kept = (previous.routes[route]?.failures ?? []).filter((f) => !seen.has(failureKey(f)) && Date.parse(f.lastSeen ?? previous.recordedAt) >= cutoff).map((f) => ({ ...f, lastSeen: f.lastSeen ?? previous.recordedAt }));
@@ -251,6 +254,24 @@ function routeExpected(suite: Suite, result: SuiteResult, route: string, part?: 
 	return lane.includes(route) && result.lane === 'sample';
 }
 
+function covers(q: Quarantine, r: Regression): boolean {
+	if (q.dimension === 'capture') return r.kind === 'capture' && r.detail.includes(q.check);
+	if ((q.route !== '*' && q.route !== r.route) || (r.kind !== 'failure' && r.kind !== 'weight')) return false;
+	if (q.dimension === 'weight') return r.kind === 'weight' && r.detail.startsWith(q.check);
+	if (q.dimension === '*') return true;
+	return r.kind === 'failure' && r.detail.startsWith(q.dimension) && r.detail.includes(`: ${q.check}`);
+}
+
+/**
+ * Whether a quarantined check failed in this run, whatever main shows. Weight is only a failure against main, so it
+ * is read from what the quarantine held.
+ */
+export function quarantinedCheckFailed(c: SuiteComparison, q: Quarantine): boolean {
+	if (q.dimension === 'capture') return (c.result?.seal.misses ?? []).some((miss) => miss.includes(q.check));
+	if (c.quarantined.some((r) => covers(q, r))) return true;
+	return Object.entries(c.result?.routes ?? {}).some(([route, record]) => record.failures.some((failure) => covers(q, { kind: 'failure', route, detail: describe(failure) })));
+}
+
 /**
  * Holds quarantined checks' regressions out of the count; an expired quarantine entry is itself a regression, of the
  * suite and not of one job's routes, so a job that compares only its own part leaves it to the report.
@@ -260,14 +281,7 @@ export function applyQuarantine(comparison: Omit<SuiteComparison, 'quarantined'>
 	const today = now.toISOString().slice(0, 10);
 	const expired = entries.filter((q) => today > q.until);
 	const live = entries.filter((q) => today <= q.until);
-	const held = (r: Regression) =>
-		live.some((q) => {
-			if (q.dimension === 'capture') return r.kind === 'capture' && r.detail.includes(q.check);
-			if ((q.route !== '*' && q.route !== r.route) || (r.kind !== 'failure' && r.kind !== 'weight')) return false;
-			if (q.dimension === 'weight') return r.kind === 'weight' && r.detail.startsWith(q.check);
-			if (q.dimension === '*') return true;
-			return r.kind === 'failure' && r.detail.startsWith(q.dimension) && r.detail.includes(`: ${q.check}`);
-		});
+	const held = (r: Regression) => live.some((q) => covers(q, r));
 	return {
 		...comparison,
 		regressions: [...comparison.regressions.filter((r) => !held(r)), ...(partOnly ? [] : expired).map((q) => ({ kind: 'step' as const, route: q.route, detail: `the quarantine of ${q.dimension} "${q.check}" (owner ${q.owner}) expired on ${q.until}: fix the nondeterminism or remove the entry` }))],
