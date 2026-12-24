@@ -1,6 +1,6 @@
 // The results table posted on a pull request, in a release gate and on a nightly issue.
-import type { Comparison, SuiteComparison } from './compare.ts';
-import type { Lane } from './types.ts';
+import { quarantinedCheckFailed, type Comparison, type SuiteComparison } from './compare.ts';
+import type { Lane, Quarantine } from './types.ts';
 
 export const COMMENT_MARKER = '<!-- markless-ecosystem-ci -->';
 
@@ -15,7 +15,15 @@ function status(c: SuiteComparison): string {
 	if (!c.result) return 'no result';
 	if (c.regressions.length) return `**${c.regressions.length} regression${c.regressions.length === 1 ? '' : 's'}**`;
 	if (!c.baseline) return 'no baseline yet';
+	const checked = Object.keys(c.result.routes).length;
+	if (c.unbaselined.length) return `**not compared** (main has no result for ${c.unbaselined.length} of ${checked} routes)`;
 	return 'no regression';
+}
+
+/** Read from the run itself, not from its regressions: a failure main has too, or a route main has no result for, still failed. */
+function failedHere(c: SuiteComparison, q: Quarantine): string {
+	if (!c.result || !Object.keys(c.result.routes).length) return 'not checked';
+	return quarantinedCheckFailed(c, q) ? 'yes' : 'no';
 }
 
 function greenCount(routes: Record<string, { ok: boolean }> | undefined): string {
@@ -48,7 +56,7 @@ export function renderMarkdown(comparison: Comparison, options: { title: string;
 	const quarantined = comparison.suites.filter((c) => c.suite.quarantine?.length);
 	if (quarantined.length) {
 		lines.push('', '<details><summary>Quarantined checks (they vary between replays of one build; run and shown, not counted)</summary>', '', '| Suite | Route | Check | Owner | Until | Failed in this run |', '| --- | --- | --- | --- | --- | --- |');
-		for (const c of quarantined) for (const q of c.suite.quarantine!) lines.push(`| ${c.suite.name} | \`${q.route}\` | ${q.dimension}: ${q.check.replace(/\|/g, '\\|')} | ${q.owner} | ${q.until} | ${c.quarantined.some((r) => r.route === q.route && r.detail.includes(q.check)) ? 'yes' : 'no'} |`);
+		for (const c of quarantined) for (const q of c.suite.quarantine!) lines.push(`| ${c.suite.name} | \`${q.route}\` | ${q.dimension}: ${q.check.replace(/\|/g, '\\|')} | ${q.owner} | ${q.until} | ${failedHere(c, q)} |`);
 		lines.push('', '</details>');
 	}
 	const timing = comparison.suites.filter((c) => c.timing.length);

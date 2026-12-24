@@ -187,7 +187,8 @@ export async function runSuite(options: RunSuiteOptions): Promise<SuiteResult> {
 			const changed = await applyOverrides(appDir, packs);
 			console.log(`[${suite.name}] Markless ${packs.sha.slice(0, 9)} overrides ${changed.join(', ')}`);
 			await rm(join(appDir, 'node_modules', '.vite'), { recursive: true, force: true });
-			await exec('npm', ['install', '--no-audit', '--no-fund', '--prefer-offline', ...(suite.install ?? [])], { cwd: appDir, env, quiet: true });
+			// Not --prefer-offline: CI's restored npm cache is never saved again, so npm would not see a version published after it.
+			await exec('npm', ['install', '--no-audit', '--no-fund', ...(suite.install ?? [])], { cwd: appDir, env, quiet: true });
 			if (suite.prepare) await runAll(suite.prepare);
 		});
 		steps.install = 'pass';
