@@ -5,7 +5,7 @@ export default {
 	name: 'shadcn-admin',
 	app: 'examples/shadcn-admin-markless',
 	// The pin plus the port on Markless 0.26.0 (shared() scopes app and subtree, @markless/ui 0.26.0).
-	migrateRef: 'c1c6105d0073b94547d019a06252c52c8562e1ba',
+	migrateRef: '1de2a61740d1cc5b5a21af8906faba1fffae18a3',
 	old: 'https://mm-shadcn-admin-old.vercel.app',
 	owner: 'markless-migrate shadcn-admin port (thejackshelton)',
 	install: ['--legacy-peer-deps'],

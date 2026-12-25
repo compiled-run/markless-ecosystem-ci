@@ -5,7 +5,7 @@ export default {
 	name: 'next-dashboard',
 	app: 'examples/next-dashboard-markless',
 	// The pin plus the port on the Nitro version @markless/router uses: with two copies its server waits for itself.
-	migrateRef: 'c1c6105d0073b94547d019a06252c52c8562e1ba',
+	migrateRef: '1de2a61740d1cc5b5a21af8906faba1fffae18a3',
 	old: 'https://mm-next-dashboard-old.vercel.app',
 	owner: 'markless-migrate next-dashboard port (thejackshelton)',
 	env: {

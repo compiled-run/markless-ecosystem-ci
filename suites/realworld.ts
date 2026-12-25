@@ -5,7 +5,7 @@ export default {
 	name: 'realworld',
 	app: 'examples/realworld-markless',
 	// The pin plus markless-migrate #768: its element() handles that may be missing say | undefined (Markless #1203).
-	migrateRef: '82eb9a02c1a06413e0bc29974a1a7c5580924a71',
+	migrateRef: 'e0ce045ab472632e87f8118ec7a8a66247ec8e13',
 	old: 'https://mm-realworld-old.vercel.app',
 	owner: 'markless-migrate realworld port (thejackshelton)',
 	env: {

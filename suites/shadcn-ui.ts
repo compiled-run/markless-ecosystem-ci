@@ -1,14 +1,14 @@
 import type { Suite } from '../src/types.ts';
 import full from './routes/shadcn-ui.json' with { type: 'json' };
 
-// ui.shadcn.com: 25 of the port's 498 pages, converted at migrateRef (the snapshot release). The old site is the Next.js
+// ui.shadcn.com: 25 of the port's 498 pages, converted at 12207a0 (the snapshot release). The old site is the Next.js
 // build served on this machine, as the port was checked against it; recording builds it from the pinned commit.
 export default {
 	name: 'shadcn-ui',
 	app: 'examples/shadcn-ui-markless',
 	old: 'http://localhost:4000',
 	owner: 'markless-migrate ui.shadcn.com port (thejackshelton)',
-	migrateRef: '12207a0e3ac135cf58d37a8e838904ef7c14abf7',
+	migrateRef: '4d356a115467489aa264d79d9e105348567d8ca3',
 	snapshot: {
 		url: 'https://github.com/compiled-run/markless-migrate/releases/download/shadcn-ui-suite-12207a0/shadcn-ui-markless-converted.tar.gz',
 		sha256: 'e52062765472804ab509d168e42b5e22d8d6cba8608421a4b4f7102e154b05de',
