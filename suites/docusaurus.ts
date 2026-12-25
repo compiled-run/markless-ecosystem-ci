@@ -18,7 +18,7 @@ export default {
 	app: 'examples/docusaurus-markless',
 	old: 'https://mm-docusaurus-old.vercel.app',
 	owner: 'markless-migrate docusaurus port (thejackshelton)',
-	migrateRef: '7a5706a605309c10003f0435befdc7412d1204c3',
+	migrateRef: '23c41388e36da3ae750d8563512090aaefdf606c',
 	// The importer copies the old site's static files and the assets its pages reference into public/, which the app
 	// does not commit; without them every image on the port was broken (nightly run 41125479602).
 	snapshot: {
