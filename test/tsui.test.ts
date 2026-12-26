@@ -15,7 +15,7 @@ const files = execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--
 if (!${idle}) for (const file of new Set(files)) if (file.endsWith('.tsrx') && existsSync(file)) renameSync(file, file.replace('.tsrx', '.tsui'));
 `;
 
-async function converted(idle: boolean): Promise<{ has: (path: string) => boolean; script: string }> {
+async function converted(idle: boolean, packages = 0): Promise<{ has: (path: string) => boolean; script: string }> {
 	const root = await mkdtemp(join(tmpdir(), 'tsui-'));
 	try {
 		const app = join(root, 'repo/examples/app');
@@ -29,6 +29,8 @@ async function converted(idle: boolean): Promise<{ has: (path: string) => boolea
 			'cli/package.json': '{ "name": "create-markless", "version": "1.0.0" }',
 			'cli/dist/node.js': command(idle),
 		};
+		// Enough ignored package files to pass the 2 MB of output that exec keeps.
+		if (packages) for (let i = 0; i < packages; i++) files[`repo/examples/app/node_modules/${'long-folder-name-'.repeat(12)}/${'f'.repeat(200)}${i}.js`] = '';
 		for (const [path, text] of Object.entries(files)) {
 			await mkdir(dirname(join(root, path)), { recursive: true });
 			await writeFile(join(root, path), text);
@@ -58,4 +60,10 @@ test('a conversion that leaves a .tsrx file behind fails', async () => {
 
 test('a script that writes pages writes them with the new ending, and its own names stay', async () => {
 	assert.equal((await converted(false)).script, "write(`pages/${name}.tsui`, converted.tsrx, 'a.tsui');\n");
+});
+
+test('ignored pages are found however many files the installed packages have', async () => {
+	const { has } = await converted(false, 5_000);
+	assert.ok(has('document.tsui'));
+	assert.ok(has('pages/index.tsui'));
 });
