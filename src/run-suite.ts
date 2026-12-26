@@ -52,6 +52,10 @@ async function freePort(): Promise<number> {
 	});
 }
 
+const DEPENDENCY_FIELDS = ['dependencies', 'devDependencies', 'optionalDependencies'];
+/** Packages Markless no longer publishes. A port that names a local tarball of one cannot install it. */
+const REMOVED = ['@markless/typescript-plugin'];
+
 /** The app's package.json with every published @markless package pointed at the packed tarball, as an npm override. */
 export async function applyOverrides(appDir: string, packs: MarklessPacks): Promise<string[]> {
 	const file = join(appDir, 'package.json');
@@ -60,7 +64,7 @@ export async function applyOverrides(appDir: string, packs: MarklessPacks): Prom
 	pkg.overrides ??= {};
 	for (const [name, tarball] of Object.entries(packs.tarballs)) {
 		const spec = `file:${tarball}`;
-		for (const field of ['dependencies', 'devDependencies', 'optionalDependencies']) {
+		for (const field of DEPENDENCY_FIELDS) {
 			if (pkg[field]?.[name]) {
 				pkg[field][name] = spec;
 				changed.push(name);
@@ -69,6 +73,15 @@ export async function applyOverrides(appDir: string, packs: MarklessPacks): Prom
 		const existing = pkg.overrides[name];
 		if (existing && typeof existing === 'object') existing['.'] = spec;
 		else pkg.overrides[name] = spec;
+	}
+	for (const name of REMOVED.filter((gone) => !packs.tarballs[gone])) {
+		for (const field of [...DEPENDENCY_FIELDS, 'overrides']) {
+			const spec = pkg[field]?.[name];
+			if (typeof spec === 'string' && spec.startsWith('file:') && !existsSync(resolve(appDir, spec.slice(5)))) {
+				delete pkg[field][name];
+				changed.push(`${name} (removed from Markless)`);
+			}
+		}
 	}
 	await writeFile(file, `${JSON.stringify(pkg, null, '\t')}\n`);
 	return [...new Set(changed)];
