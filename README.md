@@ -22,7 +22,9 @@ failures one by one, not only pass or fail.
 2. **The site on those packs.** The markless-migrate checkout is pinned in `migrate.json`. For each suite, the
    site's `package.json` gets every `@markless/*` dependency pointed at its tarball, as a dependency and as an npm
    `overrides` entry (so a package that depends on another `@markless` package gets the packed one too). Then
-   `npm install`, the suite's prepare steps, `npm run build`, and the site's own tests.
+   `npm install`, the suite's prepare steps, `npm run build`, and the site's own tests. A Markless that reads only
+   `.tsui` files is packed with its `create-markless`, and the site is converted with `upgrade tsui` before the build
+   (`src/tsui.ts`), since the pinned sites still have `.tsrx` files.
 3. **A sealed network.** The site server and the checker run with every request going through the seal
    (`src/seal/server.ts`), an HTTP proxy. Chromium is pointed at it by `src/seal/preload.mjs`; Node processes get
    `HTTPS_PROXY` with `NODE_USE_ENV_PROXY=1` and trust the run's own certificate authority through

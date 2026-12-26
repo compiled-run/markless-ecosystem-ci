@@ -12,6 +12,8 @@ export interface MarklessPacks {
 	readonly version: string;
 	/** Published package name to the absolute path of its tarball. */
 	readonly tarballs: Record<string, string>;
+	/** The tarball of `create-markless`, when this Markless reads only `.tsui` files and has the command that converts a site. */
+	readonly cli?: string;
 	/** Workspace packages still private: a site can only have them from npm, so they are not overridden. */
 	readonly unpublished: readonly string[];
 }
@@ -62,7 +64,9 @@ export async function readPacks(dir: string): Promise<MarklessPacks | undefined>
 	const stored = JSON.parse(await readFile(stamp, 'utf8')) as MarklessPacks;
 	const tarballs = Object.fromEntries(Object.entries(stored.tarballs).map(([name, file]) => [name, join(resolve(dir), basename(file))]));
 	if (!Object.values(tarballs).every((file) => existsSync(file))) return undefined;
-	return { ...stored, tarballs };
+	const cli = stored.cli && join(resolve(dir), basename(stored.cli));
+	if (cli && !existsSync(cli)) return undefined;
+	return { ...stored, tarballs, ...(cli ? { cli } : {}) };
 }
 
 export async function buildMarkless(source: MarklessSource, workspace: string, packs = join(workspace, 'packs')): Promise<MarklessPacks> {
@@ -81,15 +85,18 @@ export async function buildMarkless(source: MarklessSource, workspace: string, p
 	const tarballs: Record<string, string> = {};
 	const workspacePackages = await marklessPackages(dir);
 	const unpublished = workspacePackages.filter((pkg) => pkg.private).map((pkg) => pkg.name);
-	for (const pkg of workspacePackages.filter((p) => !p.private)) {
+	const pack = async (name: string, path: string): Promise<string> => {
 		const before = new Set(await readdir(packs));
-		await exec('pnpm', ['pack', '--pack-destination', resolve(packs)], { cwd: pkg.path, quiet: true });
+		await exec('pnpm', ['pack', '--pack-destination', resolve(packs)], { cwd: path, quiet: true });
 		const made = (await readdir(packs)).find((file) => !before.has(file) && file.endsWith('.tgz'));
-		if (!made) throw new Error(`pnpm pack wrote no tarball for ${pkg.name}`);
-		tarballs[pkg.name] = made;
-	}
+		if (!made) throw new Error(`pnpm pack wrote no tarball for ${name}`);
+		return made;
+	};
+	for (const pkg of workspacePackages.filter((p) => !p.private)) tarballs[pkg.name] = await pack(pkg.name, pkg.path);
+	const cliDir = join(dir, 'packages', 'cli');
+	const cli = existsSync(join(cliDir, 'src', 'upgrade-tsui')) ? await pack('create-markless', cliDir) : undefined;
 	const root = JSON.parse(await readFile(join(dir, 'package.json'), 'utf8')) as { version: string };
-	await writeFile(join(packs, 'packs.json'), `${JSON.stringify({ sha, version: root.version, tarballs, unpublished }, null, '\t')}\n`);
+	await writeFile(join(packs, 'packs.json'), `${JSON.stringify({ sha, version: root.version, tarballs, ...(cli ? { cli } : {}), unpublished }, null, '\t')}\n`);
 	console.log(`Markless ${sha.slice(0, 9)} (${root.version}) packed: ${Object.keys(tarballs).join(', ')}; not overridden (private): ${unpublished.join(', ') || 'none'}`);
 	return (await readPacks(packs))!;
 }

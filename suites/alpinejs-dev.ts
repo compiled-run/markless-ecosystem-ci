@@ -5,6 +5,7 @@ export default {
 	name: 'alpinejs-dev',
 	app: 'examples/alpinejs-dev-markless',
 	old: 'https://alpinejs.dev',
+	pageWriters: ['importer'],
 	owner: 'markless-migrate alpinejs-dev port (thejackshelton)',
 	routes: {
 		sample: [
