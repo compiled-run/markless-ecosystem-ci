@@ -9,6 +9,7 @@ import { pathToFileURL } from 'node:url';
 import { background, exec, execAllowFail, ExecError } from './exec.ts';
 import type { MarklessPacks } from './markless.ts';
 import type { MigrateCheckout } from './migrate.ts';
+import { convertToTsui } from './tsui.ts';
 import { sealEnv, startSeal, type SealMode } from './seal/server.ts';
 import type { FailureRecord, Lane, RouteRecord, StepStatus, Suite, SuiteResult } from './types.ts';
 
@@ -203,6 +204,8 @@ export async function runSuite(options: RunSuiteOptions): Promise<SuiteResult> {
 			// Not --prefer-offline: CI's restored npm cache is never saved again, so npm would not see a version published after it.
 			await exec('npm', ['install', '--no-audit', '--no-fund', ...(suite.install ?? [])], { cwd: appDir, env, quiet: true });
 			if (suite.prepare) await runAll(suite.prepare);
+			// After prepare: the ports' own scripts still look for .tsrx files.
+			if (packs.cli) await convertToTsui(appDir, packs.cli, join(options.workspace, 'cli'), suite.pageWriters);
 		});
 		steps.install = 'pass';
 		step = 'build';

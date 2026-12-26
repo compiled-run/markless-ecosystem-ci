@@ -17,6 +17,8 @@ export interface Suite {
 	readonly serveEnv?: Readonly<Record<string, string>>;
 	/** Commands run in the app folder before the build, after install (each an argv). */
 	readonly prepare?: readonly (readonly string[])[];
+	/** Scripts of the app, or folders of them, that write its pages again during the build; see convertToTsui. */
+	readonly pageWriters?: readonly string[];
 	/** Defaults to `npm run build`. */
 	readonly build?: readonly (readonly string[])[];
 	/** The site's own tests, run after the build. */
