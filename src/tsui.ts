@@ -15,8 +15,9 @@ const CODE = /\.(tsrx|[cm]?[jt]sx?|mdx?)$/;
  */
 export async function convertToTsui(appDir: string, cli: string, toolDir: string, pageWriters: readonly string[] = []): Promise<void> {
 	const git = async (...args: string[]) => (await exec('git', args, { cwd: appDir, quiet: true })).output;
-	const ignored = (await git('ls-files', '-z', '--others', '--ignored', '--exclude-standard', '--', '.')).split('\0');
-	const sources = ignored.filter((file) => CODE.test(file) && !NOT_SOURCE.test(file));
+	// Packages are left out by git itself: with them the list can pass what exec keeps of an output, which drops its start.
+	const listIgnored = async () => (await git('ls-files', '-z', '--others', '--ignored', '--exclude-standard', '--', '.', ':(exclude,glob)**/node_modules/**')).split('\0').filter((file) => CODE.test(file) && !NOT_SOURCE.test(file));
+	const sources = await listIgnored();
 	await rm(toolDir, { recursive: true, force: true });
 	await mkdir(toolDir, { recursive: true });
 	await writeFile(join(toolDir, 'package.json'), '{ "private": true }\n');
@@ -29,7 +30,7 @@ export async function convertToTsui(appDir: string, cli: string, toolDir: string
 	await exec('node', [join(toolDir, 'node_modules', 'create-markless', 'dist', 'node.js'), 'upgrade', 'tsui', '.', '--allow-dirty'], { cwd: appDir, quiet: true });
 	// A page that prepare removed is still in the index.
 	const listed = (await git('ls-files', '-z', '--cached', '--others', '--exclude-standard', '--', '*.tsrx')).split('\0');
-	const left = listed.filter((file) => file && existsSync(join(appDir, file)));
+	const left = [...listed, ...(await listIgnored())].filter((file) => file.endsWith('.tsrx') && existsSync(join(appDir, file)));
 	if (left.length) throw new Error(`the .tsui conversion left ${left.length} .tsrx files, such as ${left[0]}`);
 	if (!pageWriters.length) return;
 	for (const file of (await git('ls-files', '-z', '--cached', '--', ...pageWriters)).split('\0').filter((path) => CODE.test(path))) {
