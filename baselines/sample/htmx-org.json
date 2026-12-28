@@ -2,14 +2,14 @@
 	"suite": "htmx-org",
 	"lane": "sample",
 	"markless": {
-		"sha": "2e341469ed351e0ff42eb5c2b94e964e914bc45b",
-		"version": "0.28.0",
+		"sha": "df204fa3f614cdffd9db94c5e104407fd6f1379e",
+		"version": "0.30.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "e0ce045ab472632e87f8118ec7a8a66247ec8e13"
 	},
-	"recordedAt": "2026-12-27T10:19:41.924Z",
+	"recordedAt": "2026-12-28T11:28:08.835Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -26,304 +26,310 @@
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "fedde897c8",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "e5540fc8a5",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "e5540fc8a5",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "ab2a321417",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "79c34a83a5",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "091224fedc",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "82b47d84ef",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "f85b01343d",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "7db2c5f747",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "0a39fa0660",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "32619c85b7",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "8ca678cf13",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "ae181dc5c7",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "a01f60633c",
 					"dimension": "a11y",
 					"check": "axe label-content-name-mismatch: Elements must have their visible text as part of their accessible name",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "b380c276c2",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "24ebc1a09c",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "90b06c2fe0",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "90b06c2fe0",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "ead4bf9a4e",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "9a7a035548",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "944139af86",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "77187c9ee1",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "8351b1a215",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "9c3f6baec7",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "851a985265",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "cd69b1d5fd",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "5885b3ed4f",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "f448a98f1b",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "703401db8d",
 					"dimension": "behaviour",
 					"check": "browser storage after the page loads",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "e27ba9779d",
 					"dimension": "network",
 					"check": "browser request missing",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
-					"id": "5114de2b6d",
-					"dimension": "behaviour",
-					"check": "click link \"CSS Transitions\"",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"id": "781f3006a0",
+					"dimension": "a11y",
+					"check": "press Enter on link \"Anchor link for: silver-sponsors\"",
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "d878f10371",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button light rest",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "fe40072b49",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button light hover",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "941d817877",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button light focus",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "505cc0f43a",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button dark rest",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "a997a8658b",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button dark hover",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "c32a88d018",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button dark focus",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "a6c767243d",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button light rest",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "c1ac124be9",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button light hover",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "e345686d16",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button light focus",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "6f82084ff4",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button dark rest",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "7db38c100e",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button dark hover",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "04539f50ca",
 					"dimension": "visual",
 					"check": "embed host-github-com-sponsors-bigskysoftware-button dark focus",
 					"viewport": "mobile",
+					"lastSeen": "2026-12-28T11:28:08.835Z"
+				},
+				{
+					"id": "5114de2b6d",
+					"dimension": "behaviour",
+					"check": "click link \"CSS Transitions\"",
 					"lastSeen": "2026-12-27T10:19:41.924Z"
 				},
 				{
@@ -364,8 +370,8 @@
 				}
 			],
 			"weight": {
-				"downloaded": 73290,
-				"executed": 57298
+				"downloaded": 73466,
+				"executed": 57384
 			},
 			"owner": "markless-migrate htmx-org port (thejackshelton)"
 		},
@@ -377,40 +383,59 @@
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "890c74c6a9",
 					"dimension": "a11y",
 					"check": "axe label-content-name-mismatch: Elements must have their visible text as part of their accessible name",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "2884c1ad56",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "3413719f01",
 					"dimension": "visual",
 					"check": "screenshot",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "cf15ddee5e",
 					"dimension": "behaviour",
 					"check": "browser storage after the page loads",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "57d1a4db5e",
 					"dimension": "network",
 					"check": "browser request missing",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
+				},
+				{
+					"id": "d8e8ea3618",
+					"dimension": "behaviour",
+					"check": "click link \"examples\", in the layout shared with /docs/",
+					"lastSeen": "2026-12-28T11:28:08.835Z"
+				},
+				{
+					"id": "703a0cd345",
+					"dimension": "behaviour",
+					"check": "type \"Sample text from markless-migrate\" into textbox, then press Enter on link \"SortableJS demo\" (step 1), in the layout shared with /docs/",
+					"lastSeen": "2026-12-28T11:28:08.835Z"
+				},
+				{
+					"id": "9ff02f1b3e",
+					"dimension": "navigation",
+					"check": "in place from /docs/: layout during the swap",
+					"viewport": "desktop",
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "42d3ba1ed5",
@@ -422,13 +447,6 @@
 					"id": "5f89f88b69",
 					"dimension": "a11y",
 					"check": "press Space on button \"Post It!\"",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
-				},
-				{
-					"id": "7637646aed",
-					"dimension": "navigation",
-					"check": "in place from /docs/: layout during the swap",
-					"viewport": "desktop",
 					"lastSeen": "2026-12-27T10:19:41.924Z"
 				},
 				{
@@ -476,8 +494,8 @@
 				}
 			],
 			"weight": {
-				"downloaded": 75679,
-				"executed": 63813
+				"downloaded": 75855,
+				"executed": 64047
 			},
 			"owner": "markless-migrate htmx-org port (thejackshelton)"
 		},
@@ -489,39 +507,51 @@
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "9f41a03e74",
 					"dimension": "a11y",
 					"check": "axe label-content-name-mismatch: Elements must have their visible text as part of their accessible name",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "512377010d",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "5481512f14",
 					"dimension": "behaviour",
 					"check": "browser storage after the page loads",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "015679c21b",
 					"dimension": "network",
 					"check": "browser request missing",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
+				},
+				{
+					"id": "93fdac6aef",
+					"dimension": "behaviour",
+					"check": "click link \"examples\"",
+					"lastSeen": "2026-12-28T11:28:08.835Z"
+				},
+				{
+					"id": "4680e499a5",
+					"dimension": "behaviour",
+					"check": "type \"Sample text from markless-migrate\" into textbox, then press Enter on link \"SortableJS demo\" (step 1)",
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "ae6a96455a",
 					"dimension": "behaviour",
 					"check": "click link \"hx-delete\"",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "8489e23353",
@@ -537,8 +567,8 @@
 				}
 			],
 			"weight": {
-				"downloaded": 78306,
-				"executed": 57193
+				"downloaded": 78482,
+				"executed": 57336
 			},
 			"owner": "markless-migrate htmx-org port (thejackshelton)"
 		},
@@ -550,21 +580,21 @@
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "9d76762ed2",
 					"dimension": "a11y",
 					"check": "axe label-content-name-mismatch: Elements must have their visible text as part of their accessible name",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "a570cce548",
 					"dimension": "rendered",
 					"check": "accessibility tree",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-27T10:19:41.924Z"
+					"lastSeen": "2026-12-28T11:28:08.835Z"
 				},
 				{
 					"id": "c66bc9ddf8",
@@ -648,13 +678,14 @@
 				}
 			],
 			"weight": {
-				"downloaded": 99312,
-				"executed": 124290
+				"downloaded": 99469,
+				"executed": 124611
 			},
 			"owner": "markless-migrate htmx-org port (thejackshelton)"
 		}
 	},
 	"misses": [
+		"GET https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js",
 		"GET https://github.githubassets.com/assets/51-cb836ea3e3def65e.js",
 		"GET https://github.githubassets.com/assets/app-install-banner-partial.6a25d1d6b58b3d63.module.css",
 		"GET https://github.githubassets.com/assets/b2-35e229a50d0f3d05.js",
@@ -683,6 +714,7 @@
 		"GET https://github.githubassets.com/assets/w77.e1b87e47edb465e7.module.css",
 		"GET https://github.githubassets.com/assets/wp-runtime-37a48fef46886929.js",
 		"GET https://htmx.org/attributes/hx-ext/",
+		"GET https://htmx.org/examples/sortable/",
 		"GET https://htmx.org/extensions/preload",
 		"GET https://htmx.org/extensions/response-targets",
 		"GET https://htmx.org/extensions/sse"
