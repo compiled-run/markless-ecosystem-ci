@@ -2,14 +2,14 @@
 	"suite": "remix-notes",
 	"lane": "sample",
 	"markless": {
-		"sha": "df204fa3f614cdffd9db94c5e104407fd6f1379e",
+		"sha": "536e7474e88b0b5da9b6878d2796b8672fb60f8d",
 		"version": "0.30.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "14a56b4627b1327c6fad1779ec4a507e38590c75"
 	},
-	"recordedAt": "2026-12-28T11:28:04.792Z",
+	"recordedAt": "2026-12-29T11:05:36.653Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -25,12 +25,12 @@
 					"id": "9bb0b92d30",
 					"dimension": "navigation",
 					"check": "back to / after going in place from / (through a link the checker added: no page links here) to /notes/cmvcee9oe0002ag8afyyiylz8: DOM",
-					"lastSeen": "2026-12-28T11:28:04.792Z"
+					"lastSeen": "2026-12-29T11:05:36.653Z"
 				}
 			],
 			"weight": {
-				"downloaded": 83715,
-				"executed": 14274
+				"downloaded": 83940,
+				"executed": 13917
 			},
 			"owner": "markless-migrate remix-notes port (thejackshelton)"
 		},
@@ -38,16 +38,16 @@
 			"ok": true,
 			"failures": [],
 			"weight": {
-				"downloaded": 85895,
-				"executed": 14285
+				"downloaded": 97428,
+				"executed": 14001
 			}
 		},
 		"/notes": {
 			"ok": true,
 			"failures": [],
 			"weight": {
-				"downloaded": 69804,
-				"executed": 15629
+				"downloaded": 69943,
+				"executed": 49523
 			}
 		},
 		"/notes as signed-in": {
@@ -57,19 +57,19 @@
 					"id": "781a44f5b2",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2026-12-28T11:28:04.792Z"
+					"lastSeen": "2026-12-29T11:05:36.653Z"
 				},
 				{
 					"id": "75b816b410",
 					"dimension": "responsiveness",
 					"check": "navigation from link \"Notes\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-28T11:28:04.792Z"
+					"lastSeen": "2026-12-29T11:05:36.653Z"
 				}
 			],
 			"weight": {
-				"downloaded": 97253,
-				"executed": 15049
+				"downloaded": 111647,
+				"executed": 14979
 			},
 			"owner": "markless-migrate remix-notes port (thejackshelton)"
 		},
@@ -77,8 +77,8 @@
 			"ok": true,
 			"failures": [],
 			"weight": {
-				"downloaded": 69804,
-				"executed": 49866
+				"downloaded": 69943,
+				"executed": 49523
 			}
 		},
 		"/notes/cmvcee9oe0002ag8afyyiylz8 as signed-in": {
@@ -88,25 +88,25 @@
 					"id": "04d23235d9",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2026-12-28T11:28:04.792Z"
+					"lastSeen": "2026-12-29T11:05:36.653Z"
 				},
 				{
 					"id": "de1a7cd72c",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Delete\"",
-					"lastSeen": "2026-12-28T11:28:04.792Z"
+					"lastSeen": "2026-12-29T11:05:36.653Z"
 				},
 				{
 					"id": "913dee19c1",
 					"dimension": "responsiveness",
 					"check": "navigation from link \"📝 My first note\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-28T11:28:04.792Z"
+					"lastSeen": "2026-12-29T11:05:36.653Z"
 				}
 			],
 			"weight": {
-				"downloaded": 97253,
-				"executed": 15040
+				"downloaded": 111647,
+				"executed": 14772
 			},
 			"owner": "markless-migrate remix-notes port (thejackshelton)"
 		}
