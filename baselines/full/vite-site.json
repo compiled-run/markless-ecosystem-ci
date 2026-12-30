@@ -2,14 +2,14 @@
 	"suite": "vite-site",
 	"lane": "full",
 	"markless": {
-		"sha": "536e7474e88b0b5da9b6878d2796b8672fb60f8d",
+		"sha": "68af0758ffef9eb0669d6f0240006db58971c692",
 		"version": "0.30.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "14a56b4627b1327c6fad1779ec4a507e38590c75"
 	},
-	"recordedAt": "2026-12-29T11:13:23.729Z",
+	"recordedAt": "2026-12-30T10:45:33.177Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -22,33 +22,33 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "8e30e9cc62",
+					"id": "7b918d331e",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "65b931095d",
+					"id": "3bee1be178",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "0deea511d6",
 					"dimension": "navigation",
 					"check": "back to / after going in place from / to /ar/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "6305f81bd1",
 					"dimension": "navigation",
 					"check": "back to / after going in place from / to /fr/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
-				"downloaded": 58881,
-				"executed": 56429
+				"downloaded": 59034,
+				"executed": 56605
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		},
@@ -56,39 +56,39 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "4ac0850546",
+					"id": "b100b76893",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "7bf76efe7d",
+					"id": "762ff16266",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "e3ecdd6850",
 					"dimension": "navigation",
 					"check": "forward to /about/ after going back to /ar/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
-				},
-				{
-					"id": "e3017120d3",
-					"dimension": "navigation",
-					"check": "forward to /about/ after going back to /fr/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "9e95bbd021",
 					"dimension": "navigation",
 					"check": "in place from /fr/: DOM",
-					"lastSeen": "2026-12-28T11:31:51.850Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
+				},
+				{
+					"id": "7973bfaede",
+					"dimension": "navigation",
+					"check": "forward to /about/ after going back to /fr/: DOM",
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
-				"downloaded": 34225,
-				"executed": 23566
+				"downloaded": 34288,
+				"executed": 23367
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		},
@@ -99,19 +99,19 @@
 					"id": "74a848a5bb",
 					"dimension": "http",
 					"check": "status",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "e15a487ca3",
 					"dimension": "http",
 					"check": "content-type",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "6b89ae5c6e",
+					"id": "c8f35f7c36",
 					"dimension": "data",
 					"check": "line",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
@@ -124,68 +124,68 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "279b65dd87",
+					"id": "4d07e1e70a",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "f1e8fab323",
+					"id": "76f55b0f50",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "472b1a85a3",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /about/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "0eefab6710",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /about/: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "19772ff1aa",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "93617e25a9",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "ade4cc930a",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /fr/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "3f63af091e",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /fr/: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "e3e14adc0f",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /fr/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "e9c3b41604",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /fr/: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "00a7805b6e",
@@ -215,8 +215,8 @@
 				}
 			],
 			"weight": {
-				"downloaded": 57017,
-				"executed": 45038
+				"downloaded": 57170,
+				"executed": 45212
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		},
@@ -227,19 +227,19 @@
 					"id": "5c83e08242",
 					"dimension": "http",
 					"check": "status",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "2dd1b9df4a",
 					"dimension": "http",
 					"check": "content-type",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "9a66361f8f",
 					"dimension": "data",
 					"check": "format",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
@@ -252,46 +252,46 @@
 			"ok": false,
 			"failures": [
 				{
-					"id": "cc410ac470",
+					"id": "cf2458755a",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "bdaa0a3ec9",
+					"id": "af74cafa0d",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "7beafeb8e7",
+					"id": "cf49123e0f",
 					"dimension": "navigation",
 					"check": "back to /fr/ after going in place from /fr/ to /about/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "3bf717184e",
 					"dimension": "navigation",
 					"check": "back to /fr/ after going in place from /fr/ to /ar/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "5edc53d56e",
 					"dimension": "navigation",
 					"check": "forward to /fr/ after going back to /: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "3c96cd7540",
 					"dimension": "navigation",
 					"check": "in place from /ar/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "00255169c5",
 					"dimension": "navigation",
 					"check": "forward to /fr/ after going back to /ar/: DOM",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "24f0bdd2b8",
@@ -301,8 +301,8 @@
 				}
 			],
 			"weight": {
-				"downloaded": 57016,
-				"executed": 45038
+				"downloaded": 57169,
+				"executed": 45212
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		},
@@ -313,19 +313,19 @@
 					"id": "8e113a4b02",
 					"dimension": "http",
 					"check": "status",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "e729857579",
 					"dimension": "http",
 					"check": "content-type",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "1cbae7a210",
+					"id": "dcf555378f",
 					"dimension": "data",
 					"check": "line",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
@@ -349,19 +349,19 @@
 					"id": "d994ad0a6c",
 					"dimension": "http",
 					"check": "status",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "8f5c6b8acb",
 					"dimension": "http",
 					"check": "content-type",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
-					"id": "c4bf471ad8",
+					"id": "309bccbb8f",
 					"dimension": "data",
 					"check": "line",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
@@ -377,25 +377,25 @@
 					"id": "1ecd7b9fb8",
 					"dimension": "http",
 					"check": "status",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "1789bc24a8",
 					"dimension": "seo",
 					"check": "robots.txt line",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "5ff6580668",
 					"dimension": "seo",
 					"check": "robots.txt line",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "b6927acc59",
 					"dimension": "seo",
 					"check": "robots.txt line",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
@@ -411,19 +411,19 @@
 					"id": "45f6708b78",
 					"dimension": "http",
 					"check": "status",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "5809642cad",
 					"dimension": "http",
 					"check": "content-type",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				},
 				{
 					"id": "bf22f1bae1",
 					"dimension": "data",
 					"check": "format",
-					"lastSeen": "2026-12-29T11:13:23.729Z"
+					"lastSeen": "2026-12-30T10:45:33.177Z"
 				}
 			],
 			"weight": {
