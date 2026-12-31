@@ -2,14 +2,14 @@
 	"suite": "vite-site",
 	"lane": "sample",
 	"markless": {
-		"sha": "68af0758ffef9eb0669d6f0240006db58971c692",
+		"sha": "2c8cf17b9cefb3ae1748d33cfafe300d0c963005",
 		"version": "0.30.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "14a56b4627b1327c6fad1779ec4a507e38590c75"
 	},
-	"recordedAt": "2026-12-30T10:44:03.605Z",
+	"recordedAt": "2026-12-31T10:52:42.550Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -25,31 +25,31 @@
 					"id": "7b918d331e",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "3bee1be178",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "473677deb5",
 					"dimension": "navigation",
 					"check": "in place from /ar/: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "a00e2acb06",
 					"dimension": "navigation",
 					"check": "in place from /ar/, then clicking button \"Book a walk\": DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "0deea511d6",
 					"dimension": "navigation",
 					"check": "back to / after going in place from / to /ar/: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				}
 			],
 			"weight": {
@@ -65,36 +65,36 @@
 					"id": "b100b76893",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
-					"id": "217ec46e9c",
+					"id": "762ff16266",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
+				},
+				{
+					"id": "e3017120d3",
+					"dimension": "navigation",
+					"check": "forward to /about/ after going back to /fr/: DOM",
+					"lastSeen": "2026-12-31T10:52:42.550Z"
+				},
+				{
+					"id": "2ccd9e5921",
+					"dimension": "navigation",
+					"check": "back to /about/ after going in place from /about/ to /fr/: DOM",
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "9e95bbd021",
 					"dimension": "navigation",
 					"check": "in place from /fr/: DOM",
 					"lastSeen": "2026-12-30T10:44:03.605Z"
-				},
-				{
-					"id": "7973bfaede",
-					"dimension": "navigation",
-					"check": "forward to /about/ after going back to /fr/: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
-				},
-				{
-					"id": "2ccd9e5921",
-					"dimension": "navigation",
-					"check": "back to /about/ after going in place from /about/ to /fr/: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
 				}
 			],
 			"weight": {
 				"downloaded": 34288,
-				"executed": 23565
+				"executed": 23367
 			},
 			"owner": "markless-migrate vite-site port (thejackshelton)"
 		},
@@ -105,39 +105,39 @@
 					"id": "4d07e1e70a",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "76f55b0f50",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "c72b8b5e00",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "4c24a65c5f",
 					"dimension": "navigation",
 					"check": "back to /ar/ after going in place from /ar/ to /: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "19772ff1aa",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "93617e25a9",
 					"dimension": "navigation",
 					"check": "forward to /ar/ after going back to /: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				}
 			],
 			"weight": {
@@ -153,25 +153,25 @@
 					"id": "cf2458755a",
 					"dimension": "weight",
 					"check": "JavaScript downloaded",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
 					"id": "8ddcb2c61b",
 					"dimension": "weight",
 					"check": "JavaScript run at load",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
-					"id": "cf49123e0f",
+					"id": "7beafeb8e7",
 					"dimension": "navigation",
 					"check": "back to /fr/ after going in place from /fr/ to /about/: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				},
 				{
-					"id": "b1664c7082",
+					"id": "08a0ff7ab9",
 					"dimension": "navigation",
 					"check": "forward to /fr/ after going back to /about/: DOM",
-					"lastSeen": "2026-12-30T10:44:03.605Z"
+					"lastSeen": "2026-12-31T10:52:42.550Z"
 				}
 			],
 			"weight": {
