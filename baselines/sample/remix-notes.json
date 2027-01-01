@@ -9,7 +9,7 @@
 	"migrate": {
 		"sha": "14a56b4627b1327c6fad1779ec4a507e38590c75"
 	},
-	"recordedAt": "2026-12-31T10:52:45.441Z",
+	"recordedAt": "2027-01-01T11:02:01.373Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -25,12 +25,12 @@
 					"id": "9bb0b92d30",
 					"dimension": "navigation",
 					"check": "back to / after going in place from / (through a link the checker added: no page links here) to /notes/cmvcee9oe0002ag8afyyiylz8: DOM",
-					"lastSeen": "2026-12-31T10:52:45.441Z"
+					"lastSeen": "2027-01-01T11:02:01.373Z"
 				}
 			],
 			"weight": {
 				"downloaded": 84105,
-				"executed": 13918
+				"executed": 14005
 			},
 			"owner": "markless-migrate remix-notes port (thejackshelton)"
 		},
@@ -39,7 +39,7 @@
 			"failures": [],
 			"weight": {
 				"downloaded": 97758,
-				"executed": 14002
+				"executed": 13972
 			}
 		},
 		"/notes": {
@@ -57,19 +57,19 @@
 					"id": "781a44f5b2",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2026-12-31T10:52:45.441Z"
+					"lastSeen": "2027-01-01T11:02:01.373Z"
 				},
 				{
 					"id": "75b816b410",
 					"dimension": "responsiveness",
 					"check": "navigation from link \"Notes\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-31T10:52:45.441Z"
+					"lastSeen": "2027-01-01T11:02:01.373Z"
 				}
 			],
 			"weight": {
 				"downloaded": 111977,
-				"executed": 14980
+				"executed": 14782
 			},
 			"owner": "markless-migrate remix-notes port (thejackshelton)"
 		},
@@ -88,20 +88,20 @@
 					"id": "04d23235d9",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2026-12-31T10:52:45.441Z"
+					"lastSeen": "2027-01-01T11:02:01.373Z"
 				},
 				{
 					"id": "de1a7cd72c",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Delete\"",
-					"lastSeen": "2026-12-31T10:52:45.441Z"
+					"lastSeen": "2027-01-01T11:02:01.373Z"
 				},
 				{
 					"id": "913dee19c1",
 					"dimension": "responsiveness",
 					"check": "navigation from link \"📝 My first note\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-31T10:52:45.441Z"
+					"lastSeen": "2027-01-01T11:02:01.373Z"
 				}
 			],
 			"weight": {

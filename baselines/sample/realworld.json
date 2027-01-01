@@ -9,7 +9,7 @@
 	"migrate": {
 		"sha": "e0ce045ab472632e87f8118ec7a8a66247ec8e13"
 	},
-	"recordedAt": "2026-12-31T10:52:42.871Z",
+	"recordedAt": "2027-01-01T11:02:04.634Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -22,197 +22,225 @@
 			"ok": false,
 			"failures": [
 				{
+					"id": "284b2be43c",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "9e24b27865",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "dfd5afeffd",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "bbbf70e655",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
 					"id": "680ec2fd2d",
 					"dimension": "behaviour",
 					"check": "click button \" 1\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "dc9a7f8cbf",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "efe7fbcae4",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #3",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "19f9c53333",
 					"dimension": "behaviour",
 					"check": "click button \" 0\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "3036c9a9f0",
 					"dimension": "behaviour",
 					"check": "click button \" 2\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "2544511984",
 					"dimension": "behaviour",
 					"check": "click button \" 0\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "8663baffc8",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #4",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "a2a07d00cb",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #5",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "691ed1771e",
+					"dimension": "behaviour",
+					"check": "click button \" 0\" #3",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "2e96898199",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"2\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "6e4bba1836",
+					"dimension": "behaviour",
+					"check": "not exercised: button \"3\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "24728da5b7",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Learning Rust as a JavaScript developer The borrow checker is your friend Read more... javascript rust\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "27d4e3db26",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"programming\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "656bd7984d",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"web\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "048897cd56",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"teams\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "32961cdb85",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"dragons\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "8b4b916df6",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"javascript\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "c593ad05d4",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"devops\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "0f08723625",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"writing\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "2a8edb37b8",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"history\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "0afe90e305",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"debugging\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "a9cf4b12ce",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"css\"",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "5bc9a8992d",
+					"dimension": "behaviour",
+					"check": "click button \"1\", in the layout shared with /profile/ada",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "0112f73144",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Conduit\", shared with /profile/ada",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "76fcb3a9f8",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Home\", shared with /profile/ada",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "4de39f9df2",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Sign in\", shared with /profile/ada",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "8a0a99bc1b",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Sign up\", shared with /profile/ada",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "9d7a8602f7",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Conduit\" #2, shared with /profile/ada",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "9b5ad37f33",
+					"dimension": "navigation",
+					"check": "in place from /profile/ada: layout during the swap",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "2524191e88",
+					"dimension": "navigation",
+					"check": "in place from /profile/ada: <html> class and data-* attributes, against the old app reached the same way",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "fb9a237200",
+					"dimension": "rendered",
+					"check": "fresh load: <html> class and data-* attributes",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "30b6b6910e",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #6",
 					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "691ed1771e",
-					"dimension": "behaviour",
-					"check": "click button \" 0\" #3",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "2e96898199",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"2\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "6e4bba1836",
-					"dimension": "behaviour",
-					"check": "not exercised: button \"3\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "24728da5b7",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Learning Rust as a JavaScript developer The borrow checker is your friend Read more... javascript rust\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "27d4e3db26",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"programming\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "656bd7984d",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"web\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "048897cd56",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"teams\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "32961cdb85",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"dragons\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "8b4b916df6",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"javascript\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "c593ad05d4",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"devops\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "0f08723625",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"writing\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "2a8edb37b8",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"history\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "0afe90e305",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"debugging\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "a9cf4b12ce",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"css\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "5bc9a8992d",
-					"dimension": "behaviour",
-					"check": "click button \"1\", in the layout shared with /profile/ada",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "0112f73144",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Conduit\", shared with /profile/ada",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "76fcb3a9f8",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Home\", shared with /profile/ada",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "4de39f9df2",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Sign in\", shared with /profile/ada",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "8a0a99bc1b",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Sign up\", shared with /profile/ada",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "9d7a8602f7",
-					"dimension": "behaviour",
-					"check": "not exercised: link \"Conduit\" #2, shared with /profile/ada",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "2524191e88",
-					"dimension": "navigation",
-					"check": "in place from /profile/ada: <html> class and data-* attributes, against the old app reached the same way",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "fb9a237200",
-					"dimension": "rendered",
-					"check": "fresh load: <html> class and data-* attributes",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "05ffb6c8dc",
-					"dimension": "navigation",
-					"check": "in place from /profile/ada: layout during the swap",
-					"viewport": "desktop",
-					"lastSeen": "2026-12-29T11:00:29.586Z"
 				}
 			],
 			"weight": {
@@ -225,107 +253,135 @@
 			"ok": false,
 			"failures": [
 				{
+					"id": "09361f1c3a",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "3e36c9020f",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "f6004c6ad4",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "58ea265ed4",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
 					"id": "507d1a6ba9",
 					"dimension": "behaviour",
 					"check": "click button \" Follow linus\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "f817a4e0a4",
 					"dimension": "behaviour",
 					"check": "click button \" Favorite Article (1)\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "6f824ba855",
 					"dimension": "behaviour",
 					"check": "click button \" Follow linus\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "0714e718f2",
 					"dimension": "behaviour",
 					"check": "click button \" Favorite Article (1)\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "9893496855",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Follow linus\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "89b840d732",
 					"dimension": "a11y",
 					"check": "press Space on button \" Follow linus\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "7f2bc4b7dd",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Favorite Article (1)\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "b814c66e81",
 					"dimension": "a11y",
 					"check": "press Space on button \" Favorite Article (1)\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "26a63e351f",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Follow linus\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "b3fccc22de",
 					"dimension": "a11y",
 					"check": "press Space on button \" Follow linus\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "ee96c3ef05",
 					"dimension": "a11y",
 					"check": "press Enter on button \" Favorite Article (1)\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "ee3fbc5c09",
 					"dimension": "a11y",
 					"check": "press Space on button \" Favorite Article (1)\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "7b388547d6",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: URL",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
-					"id": "ba361f40f8",
+					"id": "a3a8b4e90e",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: DOM",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "57ca734678",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: computed styles of html, body, footer, h1, button",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "bd8399b504",
 					"dimension": "navigation",
 					"check": "back to /article/Notes-from-a-hackathon-16449bd5 after going in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here) to /tag/dragons: screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "4b72a3a58c",
 					"dimension": "rendered",
 					"check": "fresh load: <html> class and data-* attributes",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "c07841e626",
@@ -344,114 +400,142 @@
 			"ok": false,
 			"failures": [
 				{
+					"id": "9a86f03f00",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "634ff71f20",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "35b8f26509",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "1affa8fc99",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
 					"id": "25066bb0c1",
 					"dimension": "behaviour",
 					"check": "click button \" Follow ada\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "eac1bbf62c",
 					"dimension": "behaviour",
 					"check": "click button \" 1\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "0b179abbf7",
 					"dimension": "behaviour",
 					"check": "click button \" 2\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "9ed0f4180f",
+					"dimension": "behaviour",
+					"check": "click button \" 1\" #2",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "21b65b8db8",
 					"dimension": "behaviour",
 					"check": "click button \" 0\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "4ba809d752",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #3",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "51b7604b74",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #4",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "2aec340d6f",
 					"dimension": "behaviour",
 					"check": "click button \" 0\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "4aa0d1d808",
 					"dimension": "behaviour",
 					"check": "click button \" 1\" #5",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "e86f308278",
 					"dimension": "behaviour",
 					"check": "click button \" 2\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "9643f8bb31",
 					"dimension": "behaviour",
 					"check": "click button \"1\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "d8ae71c30d",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Conduit\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "52ffd4d415",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Home\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "c51b780d5c",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Sign in\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "2a8723b31a",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Sign up\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "d7a4a7c782",
 					"dimension": "behaviour",
 					"check": "not exercised: link \"Conduit\" #2",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "52ef143b07",
 					"dimension": "responsiveness",
 					"check": "first interaction with button \"1\" (desktop)",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "973a58eab7",
 					"dimension": "responsiveness",
 					"check": "first interaction with button \"1\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
-				},
-				{
-					"id": "9ed0f4180f",
-					"dimension": "behaviour",
-					"check": "click button \" 1\" #2",
-					"lastSeen": "2026-12-30T10:44:17.635Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "7aa16886b7",
@@ -476,138 +560,178 @@
 			"ok": false,
 			"failures": [
 				{
+					"id": "ca1211ef7d",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "f4813b5f34",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "desktop",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "286c8dd97f",
+					"dimension": "rendered",
+					"check": "accessibility tree",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "013ae0dc92",
+					"dimension": "rendered",
+					"check": "visible text",
+					"viewport": "mobile",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
 					"id": "2fc9513a9f",
 					"dimension": "behaviour",
 					"check": "click button \" 1\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "4d054771c5",
 					"dimension": "behaviour",
 					"check": "click button \" 0\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "e0ef16aff3",
 					"dimension": "behaviour",
 					"check": "click button \" 2\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "5888758655",
 					"dimension": "behaviour",
 					"check": "click button \"1\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "e11e2e664a",
 					"dimension": "a11y",
 					"check": "press Enter on button \" 1\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "1ef139099f",
 					"dimension": "a11y",
 					"check": "press Space on button \" 1\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "1290f5de84",
 					"dimension": "a11y",
 					"check": "press Enter on button \" 0\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "f7f860028d",
 					"dimension": "a11y",
 					"check": "press Space on button \" 0\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "74a881f070",
 					"dimension": "a11y",
 					"check": "press Enter on button \" 2\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "38bd03ccc5",
 					"dimension": "a11y",
 					"check": "press Space on button \" 2\"",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "4ff37ae8ec",
 					"dimension": "motion",
 					"check": "hover button \"1\": extra motion of generic (body/div)",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "78800b30d9",
 					"dimension": "motion",
 					"check": "hover button \"1\": extra motion of button \"1\" (button/button)",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "3ecca158fa",
 					"dimension": "motion",
 					"check": "focus button \"1\": extra motion of button \"1\" (button/button)",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "def3d7356f",
 					"dimension": "responsiveness",
 					"check": "first interaction with button \"1\" (desktop)",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "0e90dd24b4",
 					"dimension": "responsiveness",
 					"check": "first interaction with button \"1\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "a8b7f67e3a",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Conduit\", shared with /article/Notes-from-a-hackathon-16449bd5",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
+				},
+				{
+					"id": "0b04a30943",
+					"dimension": "behaviour",
+					"check": "not exercised: link \"Conduit\" #2, shared with /article/Notes-from-a-hackathon-16449bd5",
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "a48a569f86",
 					"dimension": "navigation",
 					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): DOM",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "3db0c24f07",
 					"dimension": "navigation",
 					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
-					"id": "af4b9eb7b6",
+					"id": "b99338b047",
 					"dimension": "navigation",
 					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here): layout during the swap",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "392b29fe07",
 					"dimension": "navigation",
 					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here), then clicking button \"1\": DOM",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "41a41fbe6a",
 					"dimension": "navigation",
 					"check": "in place from /article/Notes-from-a-hackathon-16449bd5 (through a link the checker added: no page links here), then clicking button \"1\": screenshot",
 					"viewport": "desktop",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "4c21d84f95",
 					"dimension": "rendered",
 					"check": "fresh load: <html> class and data-* attributes",
-					"lastSeen": "2026-12-31T10:52:42.871Z"
+					"lastSeen": "2027-01-01T11:02:04.634Z"
 				},
 				{
 					"id": "eea19eb03a",
