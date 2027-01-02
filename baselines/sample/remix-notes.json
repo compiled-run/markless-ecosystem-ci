@@ -2,14 +2,14 @@
 	"suite": "remix-notes",
 	"lane": "sample",
 	"markless": {
-		"sha": "2c8cf17b9cefb3ae1748d33cfafe300d0c963005",
+		"sha": "3ade13806a215263351256a060d04ec53a832f69",
 		"version": "0.30.0",
 		"ref": "main"
 	},
 	"migrate": {
 		"sha": "14a56b4627b1327c6fad1779ec4a507e38590c75"
 	},
-	"recordedAt": "2027-01-01T11:02:01.373Z",
+	"recordedAt": "2027-01-02T10:21:01.839Z",
 	"steps": {
 		"install": "pass",
 		"build": "pass",
@@ -25,7 +25,7 @@
 					"id": "9bb0b92d30",
 					"dimension": "navigation",
 					"check": "back to / after going in place from / (through a link the checker added: no page links here) to /notes/cmvcee9oe0002ag8afyyiylz8: DOM",
-					"lastSeen": "2027-01-01T11:02:01.373Z"
+					"lastSeen": "2027-01-02T10:21:01.839Z"
 				}
 			],
 			"weight": {
@@ -39,7 +39,7 @@
 			"failures": [],
 			"weight": {
 				"downloaded": 97758,
-				"executed": 13972
+				"executed": 14103
 			}
 		},
 		"/notes": {
@@ -47,7 +47,7 @@
 			"failures": [],
 			"weight": {
 				"downloaded": 70108,
-				"executed": 15328
+				"executed": 49694
 			}
 		},
 		"/notes as signed-in": {
@@ -57,14 +57,14 @@
 					"id": "781a44f5b2",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2027-01-01T11:02:01.373Z"
+					"lastSeen": "2027-01-02T10:21:01.839Z"
 				},
 				{
 					"id": "75b816b410",
 					"dimension": "responsiveness",
 					"check": "navigation from link \"Notes\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2027-01-01T11:02:01.373Z"
+					"lastSeen": "2027-01-02T10:21:01.839Z"
 				}
 			],
 			"weight": {
@@ -78,7 +78,7 @@
 			"failures": [],
 			"weight": {
 				"downloaded": 70108,
-				"executed": 15241
+				"executed": 49723
 			}
 		},
 		"/notes/cmvcee9oe0002ag8afyyiylz8 as signed-in": {
@@ -88,25 +88,25 @@
 					"id": "04d23235d9",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Logout\"",
-					"lastSeen": "2027-01-01T11:02:01.373Z"
+					"lastSeen": "2027-01-02T10:21:01.839Z"
 				},
 				{
 					"id": "de1a7cd72c",
 					"dimension": "a11y",
 					"check": "press Enter on button \"Delete\"",
-					"lastSeen": "2027-01-01T11:02:01.373Z"
+					"lastSeen": "2027-01-02T10:21:01.839Z"
 				},
 				{
 					"id": "913dee19c1",
 					"dimension": "responsiveness",
 					"check": "navigation from link \"📝 My first note\" (4x CPU, mobile)",
 					"viewport": "mobile",
-					"lastSeen": "2027-01-01T11:02:01.373Z"
+					"lastSeen": "2027-01-02T10:21:01.839Z"
 				}
 			],
 			"weight": {
 				"downloaded": 111977,
-				"executed": 14971
+				"executed": 14773
 			},
 			"owner": "markless-migrate remix-notes port (thejackshelton)"
 		}
